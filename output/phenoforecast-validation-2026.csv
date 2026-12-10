@@ -1,0 +1,5 @@
+"common_name","species_id","stage","gdd_method","gdd_startdate","base_temp","upper_temp","gdd_lower","gdd_upper","n_obs","n_positive","n_correct","accuracy","n_pred1_obs0","n_pred0_obs1","n_pred0_obs0","n_pred1_obs1"
+"emerald ash borer",1790,"adult","sng_sine",2026-01-01,54,97,391,2050,196,0,139,0.7092,57,0,139,0
+"Japanese beetle",2392,"adult","sng_sine",2026-01-01,50,92,950,2700,15,8,13,0.8667,1,1,6,7
+"spotted lanternfly",1796,"adult","sng_sine",2026-01-01,50,95,1881,3573,32,5,21,0.6562,9,2,18,3
+"spotted lanternfly",1796,"nymph","sng_sine",2026-01-01,50,95,415,2353,33,9,30,0.9091,1,2,23,7
