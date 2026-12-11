@@ -1,4 +1,4 @@
-"indivID_ppID_year","Phenophase","predicted","preddiff","site_id","latitude","longitude","elevation_in_meters","state","species_id","genus","species","common_name","kingdom","individual_id","phenophase_id","phenophase_description","first_yes_year","first_yes_month","first_yes_day","first_yes_doy","first_yes_julian_date","numdays_since_prior_no"
+"indivID_ppID_year","Phenophase","Pred","ObsMinusPred","site_id","latitude","longitude","elevation_in_meters","state","species_id","genus","species","common_name","kingdom","individual_id","phenophase_id","phenophase_description","first_yes_year","first_yes_month","first_yes_day","first_yes_doy","first_yes_julian_date","numdays_since_prior_no"
 "100727-205-2017","Bloom",122,1,22580,42.077522,-72.558563,52,"MA",36,"Syringa","vulgaris","common lilac","Plantae",100727,205,"Open flowers (lilac)",2017,5,3,123,2457877,7
 "100727-205-2019","Bloom",125,6,22580,42.077522,-72.558563,52,"MA",36,"Syringa","vulgaris","common lilac","Plantae",100727,205,"Open flowers (lilac)",2019,5,11,131,2458615,1
 "100727-205-2020","Bloom",134,9,22580,42.077522,-72.558563,52,"MA",36,"Syringa","vulgaris","common lilac","Plantae",100727,205,"Open flowers (lilac)",2020,5,22,143,2458992,9
@@ -3670,7 +3670,6 @@
 "24823-205-2021","Bloom",137,-21,8210,41.259045,-73.457031,192,"CT",36,"Syringa","vulgaris","common lilac","Plantae",24823,205,"Open flowers (lilac)",2021,4,26,116,2459331,6
 "24823-205-2022","Bloom",126,8,8210,41.259045,-73.457031,192,"CT",36,"Syringa","vulgaris","common lilac","Plantae",24823,205,"Open flowers (lilac)",2022,5,14,134,2459714,NA
 "24823-205-2023","Bloom",118,-1,8210,41.259045,-73.457031,192,"CT",36,"Syringa","vulgaris","common lilac","Plantae",24823,205,"Open flowers (lilac)",2023,4,27,117,2460062,8
-"24823-205-2024","Bloom",124,-38,2540,41.255749,-73.456375,181,"CT",36,"Syringa","vulgaris","common lilac","Plantae",24823,205,"Open flowers (lilac)",2024,3,26,86,2460396,1
 "24823-373-2013","Leaf",101,-5,8210,41.259045,-73.457031,192,"CT",36,"Syringa","vulgaris","common lilac","Plantae",24823,373,"Breaking leaf buds (lilac/honeysuckle)",2013,4,6,96,2456389,NA
 "24823-373-2014","Leaf",103,-3,8210,41.259045,-73.457031,192,"CT",36,"Syringa","vulgaris","common lilac","Plantae",24823,373,"Breaking leaf buds (lilac/honeysuckle)",2014,4,10,100,2456758,NA
 "24823-373-2015","Leaf",107,-8,8210,41.259045,-73.457031,192,"CT",36,"Syringa","vulgaris","common lilac","Plantae",24823,373,"Breaking leaf buds (lilac/honeysuckle)",2015,4,9,99,2457122,NA
@@ -3678,7 +3677,6 @@
 "24823-373-2020","Leaf",94,-8,8210,41.259045,-73.457031,192,"CT",36,"Syringa","vulgaris","common lilac","Plantae",24823,373,"Breaking leaf buds (lilac/honeysuckle)",2020,3,26,86,2458935,10
 "24823-373-2021","Leaf",94,-4,8210,41.259045,-73.457031,192,"CT",36,"Syringa","vulgaris","common lilac","Plantae",24823,373,"Breaking leaf buds (lilac/honeysuckle)",2021,3,31,90,2459305,NA
 "24823-373-2023","Leaf",93,-4,8210,41.259045,-73.457031,192,"CT",36,"Syringa","vulgaris","common lilac","Plantae",24823,373,"Breaking leaf buds (lilac/honeysuckle)",2023,3,30,89,2460034,22
-"24823-373-2024","Leaf",92,-55,2540,41.255749,-73.456375,181,"CT",36,"Syringa","vulgaris","common lilac","Plantae",24823,373,"Breaking leaf buds (lilac/honeysuckle)",2024,2,6,37,2460347,7
 "24824-205-2013","Bloom",131,-4,8210,41.259045,-73.457031,192,"CT",36,"Syringa","vulgaris","common lilac","Plantae",24824,205,"Open flowers (lilac)",2013,5,7,127,2456420,10
 "24824-205-2014","Bloom",132,2,8210,41.259045,-73.457031,192,"CT",36,"Syringa","vulgaris","common lilac","Plantae",24824,205,"Open flowers (lilac)",2014,5,14,134,2456792,8
 "24824-205-2015","Bloom",130,-4,8210,41.259045,-73.457031,192,"CT",36,"Syringa","vulgaris","common lilac","Plantae",24824,205,"Open flowers (lilac)",2015,5,6,126,2457149,8
@@ -3949,7 +3947,6 @@
 "2589-373-2009","Leaf",81,2,1421,39.626698,-102.568192,1271,"CO",36,"Syringa","vulgaris","common lilac","Plantae",2589,373,"Breaking leaf buds (lilac/honeysuckle)",2009,3,23,82,2454914,NA
 "2589-373-2010","Leaf",95,23,1421,39.626698,-102.568192,1271,"CO",36,"Syringa","vulgaris","common lilac","Plantae",2589,373,"Breaking leaf buds (lilac/honeysuckle)",2010,4,28,118,2455315,23
 "2589-373-2011","Leaf",81,14,1421,39.626698,-102.568192,1271,"CO",36,"Syringa","vulgaris","common lilac","Plantae",2589,373,"Breaking leaf buds (lilac/honeysuckle)",2011,4,5,95,2455657,NA
-"259078-373-2024","Leaf",99,3,42537,42.667778,-73.788704,76,"NY",36,"Syringa","vulgaris","common lilac","Plantae",259078,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,11,102,2460412,NA
 "259701-373-2021","Leaf",67.5,-9.5,38376,35.690624,-82.47506,768,"NC",36,"Syringa","vulgaris","common lilac","Plantae",259701,373,"Breaking leaf buds (lilac/honeysuckle)",2021,2,27,58,2459273,NA
 "260691-373-2021","Leaf",100,-4,42773,43.195473,-89.210144,303,"WI",36,"Syringa","vulgaris","common lilac","Plantae",260691,373,"Breaking leaf buds (lilac/honeysuckle)",2021,4,6,96,2459311,1
 "2607-205-2009","Bloom",126,11,260,39.900002,-104.699997,1643,"CO",36,"Syringa","vulgaris","common lilac","Plantae",2607,205,"Open flowers (lilac)",2009,5,17,137,2454969,17
@@ -4503,7 +4500,6 @@
 "289225-373-2023","Leaf",96,-3,47247,41.786282,-74.196243,87,"NY",36,"Syringa","vulgaris","common lilac","Plantae",289225,373,"Breaking leaf buds (lilac/honeysuckle)",2023,4,3,93,2460038,43
 "289266-205-2022","Bloom",134,6,22221,42.275463,-73.59787,221,"NY",36,"Syringa","vulgaris","common lilac","Plantae",289266,205,"Open flowers (lilac)",2022,5,20,140,2459720,8
 "289266-205-2023","Bloom",130,-1,22221,42.275463,-73.59787,221,"NY",36,"Syringa","vulgaris","common lilac","Plantae",289266,205,"Open flowers (lilac)",2023,5,9,129,2460074,8
-"289266-205-2024","Bloom",129,7,22221,42.275463,-73.59787,265,"NY",36,"Syringa","vulgaris","common lilac","Plantae",289266,205,"Open flowers (lilac)",2024,5,15,136,2460446,7
 "289266-373-2022","Leaf",103,1,22221,42.275463,-73.59787,221,"NY",36,"Syringa","vulgaris","common lilac","Plantae",289266,373,"Breaking leaf buds (lilac/honeysuckle)",2022,4,14,104,2459684,6
 "289266-373-2023","Leaf",102,-8,22221,42.275463,-73.59787,221,"NY",36,"Syringa","vulgaris","common lilac","Plantae",289266,373,"Breaking leaf buds (lilac/honeysuckle)",2023,4,4,94,2460039,7
 "289270-205-2022","Bloom",122,11,47174,39.665565,-105.059647,1659,"CO",36,"Syringa","vulgaris","common lilac","Plantae",289270,205,"Open flowers (lilac)",2022,5,13,133,2459713,8
@@ -4824,12 +4820,10 @@
 "317812-205-2023","Bloom",144,0,50511,46.214523,-93.412369,921,"MN",36,"Syringa","vulgaris","common lilac","Plantae",317812,205,"Open flowers (lilac)",2023,5,24,144,2460089,NA
 "32-373-2009","Leaf",126,-5,21,37.629002,-106.672997,2576,"CO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",32,373,"Breaking leaf buds (lilac/honeysuckle)",2009,5,1,121,2454953,2
 "32-373-2010","Leaf",130,0,21,37.629002,-106.672997,2576,"CO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",32,373,"Breaking leaf buds (lilac/honeysuckle)",2010,5,10,130,2455327,NA
-"322739-205-2024","Bloom",108,42,51626,47.760349,-122.191719,61,"WA",36,"Syringa","vulgaris","common lilac","Plantae",322739,205,"Open flowers (lilac)",2024,5,29,150,2460460,NA
 "3287-373-2010","Leaf",93,-11,441,43.549999,-86.080002,219,"MI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3287,373,"Breaking leaf buds (lilac/honeysuckle)",2010,3,23,82,2455279,7
 "3288-373-2010","Leaf",93,-11,441,43.549999,-86.080002,219,"MI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3288,373,"Breaking leaf buds (lilac/honeysuckle)",2010,3,23,82,2455279,7
 "33-373-2009","Leaf",126,-6,21,37.629002,-106.672997,2576,"CO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",33,373,"Breaking leaf buds (lilac/honeysuckle)",2009,4,30,120,2454952,8
 "33-373-2010","Leaf",130,0,21,37.629002,-106.672997,2576,"CO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",33,373,"Breaking leaf buds (lilac/honeysuckle)",2010,5,10,130,2455327,NA
-"332104-373-2024","Leaf",102,1,54653,44.900112,-93.296936,264,"MN",36,"Syringa","vulgaris","common lilac","Plantae",332104,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,12,103,2460413,NA
 "33340-373-2013","Leaf",95,-35,9376,46.722092,-117.015137,815,"ID",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",33340,373,"Breaking leaf buds (lilac/honeysuckle)",2013,3,1,60,2456353,NA
 "3337-205-2009","Bloom",153,-2,681,41.296783,-105.5746,2196,"WY",36,"Syringa","vulgaris","common lilac","Plantae",3337,205,"Open flowers (lilac)",2009,5,31,151,2454983,15
 "3337-205-2011","Bloom",165,-3,681,41.296783,-105.5746,2196,"WY",36,"Syringa","vulgaris","common lilac","Plantae",3337,205,"Open flowers (lilac)",2011,6,11,162,2455724,17
@@ -4982,7 +4976,6 @@
 "3475-205-2020","Bloom",150,-1,209,43.799999,-72.269997,140,"VT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3475,205,"Open flowers (lilac)",2020,5,28,149,2458998,51
 "3475-205-2022","Bloom",142,-4,209,43.799999,-72.269997,140,"VT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3475,205,"Open flowers (lilac)",2022,5,18,138,2459718,19
 "3475-205-2023","Bloom",143,-15,209,43.799999,-72.269997,140,"VT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3475,205,"Open flowers (lilac)",2023,5,8,128,2460073,13
-"3475-205-2024","Bloom",139,-8,209,43.799999,-72.269997,214,"VT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3475,205,"Open flowers (lilac)",2024,5,10,131,2460441,10
 "3475-373-2009","Leaf",115,-5,209,43.799999,-72.269997,140,"VT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3475,373,"Breaking leaf buds (lilac/honeysuckle)",2009,4,20,110,2454942,3
 "3475-373-2011","Leaf",118,-3,209,43.799999,-72.269997,140,"VT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3475,373,"Breaking leaf buds (lilac/honeysuckle)",2011,4,25,115,2455677,NA
 "3475-373-2012","Leaf",108,-25,209,43.799999,-72.269997,140,"VT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3475,373,"Breaking leaf buds (lilac/honeysuckle)",2012,3,23,83,2456010,NA
@@ -4994,7 +4987,6 @@
 "3475-373-2021","Leaf",123,-32,209,43.799999,-72.269997,140,"VT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3475,373,"Breaking leaf buds (lilac/honeysuckle)",2021,4,1,91,2459306,NA
 "3475-373-2022","Leaf",116,-26,209,43.799999,-72.269997,140,"VT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3475,373,"Breaking leaf buds (lilac/honeysuckle)",2022,3,31,90,2459670,NA
 "3475-373-2023","Leaf",107,-6,209,43.799999,-72.269997,140,"VT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3475,373,"Breaking leaf buds (lilac/honeysuckle)",2023,4,11,101,2460046,1
-"3475-373-2024","Leaf",112.5,-13.5,209,43.799999,-72.269997,214,"VT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3475,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,8,99,2460409,7
 "3475-76-1981","Bloom",96,15,209,43.799999,-72.269997,140,"VT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3475,76,"First leaf (historic lilac/honeysuckle)",1981,4,21,111,2444716,NA
 "3475-76-1982","Bloom",117,3,209,43.799999,-72.269997,140,"VT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3475,76,"First leaf (historic lilac/honeysuckle)",1982,4,30,120,2445090,NA
 "3475-76-1983","Bloom",120,-1,209,43.799999,-72.269997,140,"VT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3475,76,"First leaf (historic lilac/honeysuckle)",1983,4,29,119,2445454,NA
@@ -5721,7 +5713,6 @@
 "3909-373-2017","Leaf",44,12,1900,36.736485,-93.127144,265,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3909,373,"Breaking leaf buds (lilac/honeysuckle)",2017,2,25,56,2457810,1
 "3909-373-2018","Leaf",65,11,1900,36.736485,-93.127144,265,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3909,373,"Breaking leaf buds (lilac/honeysuckle)",2018,3,17,76,2458195,1
 "3909-373-2021","Leaf",69,6,1900,36.738079,-93.128479,280,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3909,373,"Breaking leaf buds (lilac/honeysuckle)",2021,3,16,75,2459290,1
-"3909-373-2021","Leaf",69,6,1900,36.738079,-93.127144,280,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3909,373,"Breaking leaf buds (lilac/honeysuckle)",2021,3,16,75,2459290,1
 "3909-373-2022","Leaf",65,9,1900,36.738079,-93.128479,280,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3909,373,"Breaking leaf buds (lilac/honeysuckle)",2022,3,15,74,2459654,1
 "3909-373-2023","Leaf",59,0,1900,36.738079,-93.128479,280,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3909,373,"Breaking leaf buds (lilac/honeysuckle)",2023,2,28,59,2460004,1
 "3934-373-2010","Leaf",81,-5,1905,39.97702,-75.287979,60,"PA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3934,373,"Breaking leaf buds (lilac/honeysuckle)",2010,3,17,76,2455273,NA
@@ -20075,6 +20066,770 @@
 "99260-373-2021","Leaf",70,14,22362,39.935585,-74.167046,5,"NJ",36,"Syringa","vulgaris","common lilac","Plantae",99260,373,"Breaking leaf buds (lilac/honeysuckle)",2021,3,25,84,2459299,NA
 "99879-373-2016","Leaf",42,42,22483,45.449158,-122.756554,65,"OR",36,"Syringa","vulgaris","common lilac","Plantae",99879,373,"Breaking leaf buds (lilac/honeysuckle)",2016,3,24,84,2457472,51
 "99879-373-2017","Leaf",67,8,22483,45.449158,-122.756554,65,"OR",36,"Syringa","vulgaris","common lilac","Plantae",99879,373,"Breaking leaf buds (lilac/honeysuckle)",2017,3,16,75,2457829,4
+"13-373-2024","Leaf",102,-26,9,43.097801,-87.892998,203,"WI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",13,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,16,76,2460386,1
+"14-373-2024","Leaf",102,-26,9,43.097801,-87.892998,203,"WI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",14,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,16,76,2460386,1
+"897-373-2024","Leaf",102,-36,119,43.722694,-83.057693,233,"MI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",897,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,6,66,2460376,NA
+"1185-373-2024","Leaf",102,-36,119,43.722694,-83.057693,233,"MI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",1185,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,6,66,2460376,NA
+"1482-373-2024","Leaf",99,-9,73,42.260548,-88.395477,278,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",1482,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,30,90,2460400,NA
+"1487-373-2024","Leaf",58,0,464,37.918934,-91.437325,313,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",1487,373,"Breaking leaf buds (lilac/honeysuckle)",2024,2,27,58,2460368,NA
+"1488-373-2024","Leaf",58,0,464,37.918934,-91.437325,313,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",1488,373,"Breaking leaf buds (lilac/honeysuckle)",2024,2,27,58,2460368,NA
+"2153-373-2024","Leaf",98,-26,113,42.241814,-83.693382,253,"MI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",2153,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,12,72,2460382,1
+"2154-373-2024","Leaf",98,-26,113,42.241814,-83.693382,253,"MI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",2154,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,12,72,2460382,1
+"3475-373-2024","Leaf",109,-10,209,43.799999,-72.269997,214,"VT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3475,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,8,99,2460409,7
+"3512-373-2024","Leaf",58,-11,144,37.116482,-93.422562,368,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3512,373,"Breaking leaf buds (lilac/honeysuckle)",2024,2,16,47,2460357,7
+"3513-373-2024","Leaf",58,-11,144,37.116482,-93.422562,368,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3513,373,"Breaking leaf buds (lilac/honeysuckle)",2024,2,16,47,2460357,7
+"3514-373-2024","Leaf",58,-11,144,37.116482,-93.422562,368,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3514,373,"Breaking leaf buds (lilac/honeysuckle)",2024,2,16,47,2460357,7
+"3672-373-2024","Leaf",113,-5,171,41.033333,-114.471436,1775,"NV",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3672,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,17,108,2460418,NA
+"3693-373-2024","Leaf",106,10,132,45.704201,-95.018402,399,"MN",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3693,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,25,116,2460426,1
+"3695-373-2024","Leaf",106,7,132,45.704201,-95.018402,399,"MN",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3695,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,22,113,2460423,1
+"3909-373-2024","Leaf",58,4,1900,36.738079,-93.128479,298,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3909,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,2,62,2460372,1
+"4118-373-2024","Leaf",70,7,1624,40.75375,-73.885437,13,"NY",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",4118,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,17,77,2460387,7
+"4533-373-2024","Leaf",74,-7,2214,40.524437,-79.953362,296,"PA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",4533,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,7,67,2460377,9
+"4534-373-2024","Leaf",74,-7,2214,40.524437,-79.953362,296,"PA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",4534,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,7,67,2460377,9
+"5155-373-2024","Leaf",91,-19,2461,42.307705,-71.119911,25,"MA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",5155,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,12,72,2460382,NA
+"6667-373-2024","Leaf",48,34,965,36.109207,-79.220932,209,"NC",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",6667,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,22,82,2460392,NA
+"6668-373-2024","Leaf",48,34,965,36.109207,-79.220932,209,"NC",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",6668,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,22,82,2460392,NA
+"10248-373-2024","Leaf",51,7,5220,47.255966,-122.185921,141,"WA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",10248,373,"Breaking leaf buds (lilac/honeysuckle)",2024,2,27,58,2460368,NA
+"10847-373-2024","Leaf",93,-5,5328,42.204594,-85.609924,267,"MI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",10847,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,28,88,2460398,NA
+"28240-373-2024","Leaf",106,7,132,45.704201,-95.018402,399,"MN",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",28240,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,22,113,2460423,1
+"28241-373-2024","Leaf",106,10,132,45.704201,-95.018402,399,"MN",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",28241,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,25,116,2460426,1
+"38579-373-2024","Leaf",81,2,8253,40.672852,-111.969254,1333,"UT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",38579,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,23,83,2460393,26
+"39818-373-2024","Leaf",64,-4,8904,35.510715,-83.303322,695,"NC",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",39818,373,"Breaking leaf buds (lilac/honeysuckle)",2024,2,29,60,2460370,16
+"41730-373-2024","Leaf",74,0,10585,41.433689,-81.693153,219,"OH",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",41730,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,14,74,2460384,7
+"43592-373-2024","Leaf",106,7,132,45.704201,-95.018402,399,"MN",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",43592,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,22,113,2460423,1
+"43593-373-2024","Leaf",106,10,132,45.704201,-95.018402,399,"MN",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",43593,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,25,116,2460426,1
+"67332-373-2024","Leaf",59,-2,16682,38.014923,-84.515793,314,"KY",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",67332,373,"Breaking leaf buds (lilac/honeysuckle)",2024,2,26,57,2460367,8
+"85184-373-2024","Leaf",102,-16,20151,43.077843,-87.881523,192,"WI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",85184,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,26,86,2460396,1
+"85185-373-2024","Leaf",102,-16,20151,43.077843,-87.881523,192,"WI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",85185,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,26,86,2460396,1
+"85186-373-2024","Leaf",102,-16,20151,43.077843,-87.881523,192,"WI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",85186,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,26,86,2460396,1
+"97798-373-2024","Leaf",106,-4,22151,41.972759,-73.219887,384,"CT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",97798,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,11,102,2460412,1
+"97800-373-2024","Leaf",106,-4,22151,41.972759,-73.219887,384,"CT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",97800,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,11,102,2460412,1
+"97801-373-2024","Leaf",106,-4,22151,41.972759,-73.219887,384,"CT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",97801,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,11,102,2460412,1
+"103646-373-2024","Leaf",58,4,17591,36.73835,-93.129013,298,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",103646,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,2,62,2460372,1
+"105440-373-2024","Leaf",70,-4,23113,39.624603,-79.948975,346,"WV",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",105440,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,6,66,2460376,NA
+"118758-373-2024","Leaf",69,-2,25041,38.426029,-78.923943,395,"VA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",118758,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,7,67,2460377,4
+"118759-373-2024","Leaf",69,-2,25041,38.426029,-78.923943,395,"VA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",118759,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,7,67,2460377,4
+"120514-373-2024","Leaf",91,2,22259,41.913818,-87.720345,183,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",120514,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,2,93,2460403,NA
+"120535-373-2024","Leaf",91,-16,25182,41.913658,-87.71904,183,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",120535,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,15,75,2460385,NA
+"120542-373-2024","Leaf",91,-16,25182,41.913658,-87.71904,183,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",120542,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,15,75,2460385,NA
+"122421-373-2024","Leaf",91,-16,25193,41.913685,-87.714592,183,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",122421,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,15,75,2460385,NA
+"122428-373-2024","Leaf",91,-16,25193,41.913685,-87.714592,183,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",122428,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,15,75,2460385,NA
+"122732-373-2024","Leaf",91,8,25196,41.913803,-87.70285,182,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",122732,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,8,99,2460409,NA
+"123276-373-2024","Leaf",91,-13,25426,41.913845,-87.695633,182,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123276,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,18,78,2460388,NA
+"123279-373-2024","Leaf",91,-13,25426,41.913845,-87.695633,182,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123279,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,18,78,2460388,NA
+"123323-373-2024","Leaf",91,-13,25426,41.913845,-87.695633,182,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123323,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,18,78,2460388,NA
+"123338-373-2024","Leaf",91,10,25427,41.913925,-87.688812,181,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123338,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,10,101,2460411,NA
+"123342-373-2024","Leaf",91,10,25427,41.913925,-87.688812,181,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123342,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,10,101,2460411,NA
+"123354-373-2024","Leaf",74,12,25428,41.913986,-87.683258,181,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123354,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,26,86,2460396,NA
+"123367-373-2024","Leaf",74,12,25428,41.913986,-87.683258,181,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123367,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,26,86,2460396,NA
+"123455-373-2024","Leaf",74,26,25431,41.914261,-87.677895,181,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123455,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,9,100,2460410,NA
+"123467-373-2024","Leaf",74,6,25432,41.914173,-87.676033,181,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123467,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,20,80,2460390,NA
+"123493-373-2024","Leaf",74,9,25434,41.914272,-87.668953,180,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123493,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,23,83,2460393,NA
+"144370-373-2024","Leaf",78,0,26119,40.751404,-111.863243,1437,"UT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",144370,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,18,78,2460388,5
+"144373-373-2024","Leaf",82,-2,25346,40.739483,-111.850883,1378,"UT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",144373,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,20,80,2460390,3
+"160101-373-2024","Leaf",107,-6,30051,44.478752,-84.672668,364,"MI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",160101,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,10,101,2460411,3
+"161388-373-2024","Leaf",105,-7,23232,41.157562,-104.883636,1893,"WY",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",161388,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,7,98,2460408,3
+"164218-373-2024","Leaf",107,-6,30051,44.478752,-84.672668,364,"MI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",164218,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,10,101,2460411,3
+"164982-373-2024","Leaf",65,6,25686,38.920872,-77.357056,119,"VA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",164982,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,11,71,2460381,NA
+"186023-373-2024","Leaf",78,-21,26119,40.751404,-111.863243,1437,"UT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",186023,373,"Breaking leaf buds (lilac/honeysuckle)",2024,2,26,57,2460367,14
+"186304-373-2024","Leaf",65,6,33267,38.920841,-77.357124,112,"VA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",186304,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,11,71,2460381,NA
+"196967-373-2024","Leaf",99,-24,34052,43.309284,-78.85627,74,"NY",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",196967,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,15,75,2460385,8
+"230340-373-2024","Leaf",75,25,16267,41.480042,-81.14473,379,"OH",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",230340,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,9,100,2460410,NA
+"292087-373-2024","Leaf",74,-10,47299,40.567341,-79.966789,305,"PA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",292087,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,4,64,2460374,2
+"13-205-2024","Bloom",130,-5,9,43.097801,-87.892998,203,"WI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",13,205,"Open flowers (lilac)",2024,5,4,125,2460435,1
+"14-205-2024","Bloom",130,-5,9,43.097801,-87.892998,203,"WI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",14,205,"Open flowers (lilac)",2024,5,4,125,2460435,1
+"633-205-2024","Bloom",85,28,459,36.524502,-92.751999,229,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",633,205,"Open flowers (lilac)",2024,4,22,113,2460423,NA
+"897-205-2024","Bloom",133,-13,119,43.722694,-83.057693,233,"MI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",897,205,"Open flowers (lilac)",2024,4,29,120,2460430,54
+"1185-205-2024","Bloom",133,-11,119,43.722694,-83.057693,233,"MI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",1185,205,"Open flowers (lilac)",2024,5,1,122,2460432,2
+"1487-205-2024","Bloom",93,-2,464,37.918934,-91.437325,313,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",1487,205,"Open flowers (lilac)",2024,3,31,91,2460401,5
+"2153-205-2024","Bloom",123,-4,113,42.241814,-83.693382,253,"MI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",2153,205,"Open flowers (lilac)",2024,4,28,119,2460429,1
+"2154-205-2024","Bloom",123,-4,113,42.241814,-83.693382,253,"MI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",2154,205,"Open flowers (lilac)",2024,4,28,119,2460429,1
+"3475-205-2024","Bloom",138,-7,209,43.799999,-72.269997,214,"VT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3475,205,"Open flowers (lilac)",2024,5,10,131,2460441,10
+"3512-205-2024","Bloom",92,4,144,37.116482,-93.422562,368,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3512,205,"Open flowers (lilac)",2024,4,5,96,2460406,10
+"3513-205-2024","Bloom",92,-10,144,37.116482,-93.422562,368,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3513,205,"Open flowers (lilac)",2024,3,22,82,2460392,2
+"3514-205-2024","Bloom",92,-6,144,37.116482,-93.422562,368,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3514,205,"Open flowers (lilac)",2024,3,26,86,2460396,4
+"3672-205-2024","Bloom",155,-47,171,41.033333,-114.471436,1775,"NV",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3672,205,"Open flowers (lilac)",2024,4,17,108,2460418,NA
+"3693-205-2024","Bloom",138,0,132,45.704201,-95.018402,399,"MN",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3693,205,"Open flowers (lilac)",2024,5,17,138,2460448,1
+"3695-205-2024","Bloom",138,1,132,45.704201,-95.018402,399,"MN",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3695,205,"Open flowers (lilac)",2024,5,18,139,2460449,1
+"3909-205-2024","Bloom",91,6,1900,36.738079,-93.128479,298,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3909,205,"Open flowers (lilac)",2024,4,6,97,2460407,20
+"4118-205-2024","Bloom",108,4,1624,40.75375,-73.885437,13,"NY",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",4118,205,"Open flowers (lilac)",2024,4,21,112,2460422,7
+"5155-205-2024","Bloom",125,-23,2461,42.307705,-71.119911,25,"MA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",5155,205,"Open flowers (lilac)",2024,4,11,102,2460412,10
+"6667-205-2024","Bloom",82,0,965,36.109207,-79.220932,209,"NC",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",6667,205,"Open flowers (lilac)",2024,3,22,82,2460392,NA
+"10248-205-2024","Bloom",107,-4,5220,47.255966,-122.185921,141,"WA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",10248,205,"Open flowers (lilac)",2024,4,12,103,2460413,11
+"10847-205-2024","Bloom",123,-2,5328,42.204594,-85.609924,267,"MI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",10847,205,"Open flowers (lilac)",2024,4,30,121,2460431,33
+"12884-205-2024","Bloom",102,1,5705,47.904869,-122.303612,115,"WA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",12884,205,"Open flowers (lilac)",2024,4,12,103,2460413,NA
+"12885-205-2024","Bloom",102,1,5705,47.904869,-122.303612,115,"WA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",12885,205,"Open flowers (lilac)",2024,4,12,103,2460413,NA
+"28240-205-2024","Bloom",138,-1,132,45.704201,-95.018402,399,"MN",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",28240,205,"Open flowers (lilac)",2024,5,16,137,2460447,1
+"28241-205-2024","Bloom",138,0,132,45.704201,-95.018402,399,"MN",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",28241,205,"Open flowers (lilac)",2024,5,17,138,2460448,1
+"38579-205-2024","Bloom",116,-1,8253,40.672852,-111.969254,1333,"UT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",38579,205,"Open flowers (lilac)",2024,4,24,115,2460425,6
+"41730-205-2024","Bloom",120,-11,10585,41.433689,-81.693153,219,"OH",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",41730,205,"Open flowers (lilac)",2024,4,18,109,2460419,7
+"43592-205-2024","Bloom",138,-1,132,45.704201,-95.018402,399,"MN",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",43592,205,"Open flowers (lilac)",2024,5,16,137,2460447,1
+"43593-205-2024","Bloom",138,0,132,45.704201,-95.018402,399,"MN",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",43593,205,"Open flowers (lilac)",2024,5,17,138,2460448,1
+"67231-205-2024","Bloom",122,-2,17497,35.518261,-105.917198,2056,"NM",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",67231,205,"Open flowers (lilac)",2024,4,29,120,2460430,NA
+"67332-205-2024","Bloom",99,10,16682,38.014923,-84.515793,314,"KY",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",67332,205,"Open flowers (lilac)",2024,4,18,109,2460419,30
+"85184-205-2024","Bloom",130,-5,20151,43.077843,-87.881523,192,"WI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",85184,205,"Open flowers (lilac)",2024,5,4,125,2460435,1
+"85185-205-2024","Bloom",130,-5,20151,43.077843,-87.881523,192,"WI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",85185,205,"Open flowers (lilac)",2024,5,4,125,2460435,1
+"85186-205-2024","Bloom",130,-5,20151,43.077843,-87.881523,192,"WI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",85186,205,"Open flowers (lilac)",2024,5,4,125,2460435,1
+"97798-205-2024","Bloom",136,-1,22151,41.972759,-73.219887,384,"CT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",97798,205,"Open flowers (lilac)",2024,5,14,135,2460445,2
+"97800-205-2024","Bloom",136,-1,22151,41.972759,-73.219887,384,"CT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",97800,205,"Open flowers (lilac)",2024,5,14,135,2460445,2
+"97801-205-2024","Bloom",136,-1,22151,41.972759,-73.219887,384,"CT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",97801,205,"Open flowers (lilac)",2024,5,14,135,2460445,2
+"103646-205-2024","Bloom",91,6,17591,36.73835,-93.129013,298,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",103646,205,"Open flowers (lilac)",2024,4,6,97,2460407,20
+"118758-205-2024","Bloom",107,-3,25041,38.426029,-78.923943,395,"VA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",118758,205,"Open flowers (lilac)",2024,4,13,104,2460414,6
+"118759-205-2024","Bloom",107,-3,25041,38.426029,-78.923943,395,"VA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",118759,205,"Open flowers (lilac)",2024,4,13,104,2460414,6
+"120514-205-2024","Bloom",121,-15,22259,41.913818,-87.720345,183,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",120514,205,"Open flowers (lilac)",2024,4,15,106,2460416,7
+"120535-205-2024","Bloom",121,-9,25182,41.913658,-87.71904,183,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",120535,205,"Open flowers (lilac)",2024,4,21,112,2460422,6
+"120542-205-2024","Bloom",121,-15,25182,41.913658,-87.71904,183,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",120542,205,"Open flowers (lilac)",2024,4,15,106,2460416,5
+"122421-205-2024","Bloom",121,-15,25193,41.913685,-87.714592,183,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",122421,205,"Open flowers (lilac)",2024,4,15,106,2460416,5
+"122428-205-2024","Bloom",121,-15,25193,41.913685,-87.714592,183,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",122428,205,"Open flowers (lilac)",2024,4,15,106,2460416,5
+"122732-205-2024","Bloom",121,-17,25196,41.913803,-87.70285,182,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",122732,205,"Open flowers (lilac)",2024,4,13,104,2460414,5
+"122739-205-2024","Bloom",121,-9,25196,41.913803,-87.70285,182,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",122739,205,"Open flowers (lilac)",2024,4,21,112,2460422,13
+"123276-205-2024","Bloom",121,-14,25426,41.913845,-87.695633,182,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123276,205,"Open flowers (lilac)",2024,4,16,107,2460417,3
+"123279-205-2024","Bloom",121,-7,25426,41.913845,-87.695633,182,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123279,205,"Open flowers (lilac)",2024,4,23,114,2460424,2
+"123323-205-2024","Bloom",121,-14,25426,41.913845,-87.695633,182,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123323,205,"Open flowers (lilac)",2024,4,16,107,2460417,3
+"123354-205-2024","Bloom",119,-12,25428,41.913986,-87.683258,181,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123354,205,"Open flowers (lilac)",2024,4,16,107,2460417,1
+"123367-205-2024","Bloom",119,-3,25428,41.913986,-87.683258,181,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123367,205,"Open flowers (lilac)",2024,4,25,116,2460426,3
+"123455-205-2024","Bloom",119,-1,25431,41.914261,-87.677895,181,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123455,205,"Open flowers (lilac)",2024,4,27,118,2460428,6
+"123467-205-2024","Bloom",119,-10,25432,41.914173,-87.676033,181,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123467,205,"Open flowers (lilac)",2024,4,18,109,2460419,3
+"123493-205-2024","Bloom",119,-6,25434,41.914272,-87.668953,180,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123493,205,"Open flowers (lilac)",2024,4,22,113,2460423,8
+"144370-205-2024","Bloom",114,-1,26119,40.751404,-111.863243,1437,"UT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",144370,205,"Open flowers (lilac)",2024,4,22,113,2460423,3
+"144373-205-2024","Bloom",121,-9,25346,40.739483,-111.850883,1378,"UT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",144373,205,"Open flowers (lilac)",2024,4,21,112,2460422,1
+"164982-205-2024","Bloom",102,0,25686,38.920872,-77.357056,119,"VA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",164982,205,"Open flowers (lilac)",2024,4,11,102,2460412,1
+"186023-205-2024","Bloom",114,-11,26119,40.751404,-111.863243,1437,"UT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",186023,205,"Open flowers (lilac)",2024,4,12,103,2460413,1
+"186304-205-2024","Bloom",102,1,33267,38.920841,-77.357124,112,"VA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",186304,205,"Open flowers (lilac)",2024,4,12,103,2460413,1
+"196967-205-2024","Bloom",128,0,34052,43.309284,-78.85627,74,"NY",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",196967,205,"Open flowers (lilac)",2024,5,7,128,2460438,8
+"292087-205-2024","Bloom",118,-8,47299,40.567341,-79.966789,305,"PA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",292087,205,"Open flowers (lilac)",2024,4,19,110,2460420,31
+"56-373-2024","Leaf",102,-26,9,43.097801,-87.892998,203,"WI",36,"Syringa","vulgaris","common lilac","Plantae",56,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,16,76,2460386,1
+"57-373-2024","Leaf",102,-30,9,43.097801,-87.892998,203,"WI",36,"Syringa","vulgaris","common lilac","Plantae",57,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,12,72,2460382,1
+"59-373-2024","Leaf",102,-30,9,43.097801,-87.892998,203,"WI",36,"Syringa","vulgaris","common lilac","Plantae",59,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,12,72,2460382,1
+"60-373-2024","Leaf",102,-3,9,43.097801,-87.892998,203,"WI",36,"Syringa","vulgaris","common lilac","Plantae",60,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,8,99,2460409,1
+"61-373-2024","Leaf",102,-26,9,43.097801,-87.892998,203,"WI",36,"Syringa","vulgaris","common lilac","Plantae",61,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,16,76,2460386,1
+"430-373-2024","Leaf",58,6,101,37.169998,-98.029999,410,"KS",36,"Syringa","vulgaris","common lilac","Plantae",430,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,4,64,2460374,NA
+"640-373-2024","Leaf",81,31,777,39.719887,-104.917572,1638,"CO",36,"Syringa","vulgaris","common lilac","Plantae",640,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,21,112,2460422,NA
+"896-373-2024","Leaf",102,-36,119,43.722694,-83.057693,233,"MI",36,"Syringa","vulgaris","common lilac","Plantae",896,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,6,66,2460376,NA
+"1184-373-2024","Leaf",102,-36,119,43.722694,-83.057693,233,"MI",36,"Syringa","vulgaris","common lilac","Plantae",1184,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,6,66,2460376,NA
+"1320-373-2024","Leaf",71,-5,1074,39.367615,-85.242989,282,"IN",36,"Syringa","vulgaris","common lilac","Plantae",1320,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,6,66,2460376,NA
+"1387-373-2024","Leaf",102,-7,1109,44.750778,-108.767281,1344,"WY",36,"Syringa","vulgaris","common lilac","Plantae",1387,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,4,95,2460405,3
+"2099-373-2024","Leaf",104,5,2,43.08535,-70.69133,15,"ME",36,"Syringa","vulgaris","common lilac","Plantae",2099,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,18,109,2460419,5
+"2155-373-2024","Leaf",98,-27,113,42.241814,-83.693382,253,"MI",36,"Syringa","vulgaris","common lilac","Plantae",2155,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,11,71,2460381,2
+"2156-373-2024","Leaf",98,-25,113,42.241814,-83.693382,253,"MI",36,"Syringa","vulgaris","common lilac","Plantae",2156,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,13,73,2460383,1
+"2319-373-2024","Leaf",100,-28,1419,42.011166,-88.503304,280,"IL",36,"Syringa","vulgaris","common lilac","Plantae",2319,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,12,72,2460382,49
+"3337-373-2024","Leaf",122,-7,681,41.296783,-105.5746,2199,"WY",36,"Syringa","vulgaris","common lilac","Plantae",3337,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,24,115,2460425,NA
+"3338-373-2024","Leaf",122,-7,681,41.296783,-105.5746,2199,"WY",36,"Syringa","vulgaris","common lilac","Plantae",3338,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,24,115,2460425,NA
+"3694-373-2024","Leaf",106,-1,132,45.704201,-95.018402,399,"MN",36,"Syringa","vulgaris","common lilac","Plantae",3694,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,14,105,2460415,1
+"5083-373-2024","Leaf",119,-14,1904,47.143215,-93.431,399,"MN",36,"Syringa","vulgaris","common lilac","Plantae",5083,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,14,105,2460415,2
+"6116-373-2024","Leaf",94,-2,263,40.58725,-104.963005,1527,"CO",36,"Syringa","vulgaris","common lilac","Plantae",6116,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,1,92,2460402,3
+"8403-373-2024","Leaf",122,-2,2803,39.971001,-105.397003,2329,"CO",36,"Syringa","vulgaris","common lilac","Plantae",8403,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,29,120,2460430,14
+"17982-373-2024","Leaf",101,-21,6362,43.012966,-73.649918,108,"NY",36,"Syringa","vulgaris","common lilac","Plantae",17982,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,20,80,2460390,8
+"24116-373-2024","Leaf",30,47,8330,39.126736,-122.8461,525,"CA",36,"Syringa","vulgaris","common lilac","Plantae",24116,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,17,77,2460387,NA
+"24823-373-2024","Leaf",92,-55,2540,41.255749,-73.456375,181,"CT",36,"Syringa","vulgaris","common lilac","Plantae",24823,373,"Breaking leaf buds (lilac/honeysuckle)",2024,2,6,37,2460347,7
+"24824-373-2024","Leaf",92,-87,8210,41.259045,-73.457031,181,"CT",36,"Syringa","vulgaris","common lilac","Plantae",24824,373,"Breaking leaf buds (lilac/honeysuckle)",2024,1,5,5,2460315,NA
+"25727-373-2024","Leaf",92,-87,8210,41.259045,-73.457031,181,"CT",36,"Syringa","vulgaris","common lilac","Plantae",25727,373,"Breaking leaf buds (lilac/honeysuckle)",2024,1,5,5,2460315,NA
+"38817-373-2024","Leaf",89,15,10143,39.579479,-105.124023,1740,"CO",36,"Syringa","vulgaris","common lilac","Plantae",38817,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,13,104,2460414,1
+"39635-373-2024","Leaf",110,18,10241,44.394394,-69.311577,140,"ME",36,"Syringa","vulgaris","common lilac","Plantae",39635,373,"Breaking leaf buds (lilac/honeysuckle)",2024,5,7,128,2460438,8
+"43591-373-2024","Leaf",106,1,132,45.704201,-95.018402,399,"MN",36,"Syringa","vulgaris","common lilac","Plantae",43591,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,16,107,2460417,1
+"55995-373-2024","Leaf",79,38,105,39.344501,-101.748596,1126,"KS",36,"Syringa","vulgaris","common lilac","Plantae",55995,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,26,117,2460427,NA
+"56056-373-2024","Leaf",58,0,464,37.918934,-91.437325,313,"MO",36,"Syringa","vulgaris","common lilac","Plantae",56056,373,"Breaking leaf buds (lilac/honeysuckle)",2024,2,27,58,2460368,NA
+"60988-373-2024","Leaf",55,-8,5428,48.033489,-122.598724,14,"WA",36,"Syringa","vulgaris","common lilac","Plantae",60988,373,"Breaking leaf buds (lilac/honeysuckle)",2024,2,16,47,2460357,NA
+"61652-373-2024","Leaf",74,0,10585,41.433689,-81.693153,219,"OH",36,"Syringa","vulgaris","common lilac","Plantae",61652,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,14,74,2460384,7
+"67081-373-2024","Leaf",101,-21,6362,43.012966,-73.649918,108,"NY",36,"Syringa","vulgaris","common lilac","Plantae",67081,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,20,80,2460390,8
+"69134-373-2024","Leaf",103,-6,17768,45.031456,-93.175041,276,"MN",36,"Syringa","vulgaris","common lilac","Plantae",69134,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,6,97,2460407,1
+"69504-373-2024","Leaf",105,-13,9652,44.768246,-94.155746,309,"MN",36,"Syringa","vulgaris","common lilac","Plantae",69504,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,1,92,2460402,NA
+"69944-373-2024","Leaf",120,-19,5674,44.910587,-70.266861,261,"ME",36,"Syringa","vulgaris","common lilac","Plantae",69944,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,10,101,2460411,1
+"84401-373-2024","Leaf",101,-21,6362,43.012966,-73.649918,108,"NY",36,"Syringa","vulgaris","common lilac","Plantae",84401,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,20,80,2460390,8
+"86667-373-2024","Leaf",104,29,10383,43.315392,-73.84024,221,"NY",36,"Syringa","vulgaris","common lilac","Plantae",86667,373,"Breaking leaf buds (lilac/honeysuckle)",2024,5,12,133,2460443,NA
+"87876-373-2024","Leaf",102,-8,6481,42.456135,-72.344215,265,"MA",36,"Syringa","vulgaris","common lilac","Plantae",87876,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,3,94,2460404,14
+"87877-373-2024","Leaf",102,-8,6481,42.456135,-72.344215,265,"MA",36,"Syringa","vulgaris","common lilac","Plantae",87877,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,3,94,2460404,14
+"88628-373-2024","Leaf",110,-11,20787,43.899509,-69.957726,22,"ME",36,"Syringa","vulgaris","common lilac","Plantae",88628,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,8,99,2460409,NA
+"100727-373-2024","Leaf",93,-17,22580,42.077522,-72.558563,48,"MA",36,"Syringa","vulgaris","common lilac","Plantae",100727,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,16,76,2460386,3
+"103656-373-2024","Leaf",106,-2,132,45.704201,-95.018402,399,"MN",36,"Syringa","vulgaris","common lilac","Plantae",103656,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,13,104,2460414,1
+"103970-373-2024","Leaf",94,-1,20305,40.616798,-105.144737,1574,"CO",36,"Syringa","vulgaris","common lilac","Plantae",103970,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,2,93,2460403,NA
+"106182-373-2024","Leaf",105,2,23232,41.157562,-104.883636,1893,"WY",36,"Syringa","vulgaris","common lilac","Plantae",106182,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,16,107,2460417,1
+"106867-373-2024","Leaf",105,2,23232,41.157562,-104.883636,1893,"WY",36,"Syringa","vulgaris","common lilac","Plantae",106867,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,16,107,2460417,1
+"121700-373-2024","Leaf",101,-29,25319,43.069355,-89.432106,289,"WI",36,"Syringa","vulgaris","common lilac","Plantae",121700,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,12,72,2460382,NA
+"122003-373-2024","Leaf",82,-5,25346,40.739483,-111.850883,1378,"UT",36,"Syringa","vulgaris","common lilac","Plantae",122003,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,17,77,2460387,4
+"133817-373-2024","Leaf",70,-12,26533,39.637924,-79.967239,296,"WV",36,"Syringa","vulgaris","common lilac","Plantae",133817,373,"Breaking leaf buds (lilac/honeysuckle)",2024,2,27,58,2460368,NA
+"135471-373-2024","Leaf",70,-12,26533,39.637924,-79.967239,296,"WV",36,"Syringa","vulgaris","common lilac","Plantae",135471,373,"Breaking leaf buds (lilac/honeysuckle)",2024,2,27,58,2460368,NA
+"135472-373-2024","Leaf",70,-12,26533,39.637924,-79.967239,296,"WV",36,"Syringa","vulgaris","common lilac","Plantae",135472,373,"Breaking leaf buds (lilac/honeysuckle)",2024,2,27,58,2460368,NA
+"139336-373-2024","Leaf",105,1,27026,43.413593,-70.810211,157,"ME",36,"Syringa","vulgaris","common lilac","Plantae",139336,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,15,106,2460416,1
+"139338-373-2024","Leaf",105,1,27026,43.413593,-70.810211,157,"ME",36,"Syringa","vulgaris","common lilac","Plantae",139338,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,15,106,2460416,30
+"158879-373-2024","Leaf",96,-16,29822,39.774708,-105.232208,1916,"CO",36,"Syringa","vulgaris","common lilac","Plantae",158879,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,20,80,2460390,NA
+"159252-373-2024","Leaf",95,-12,29887,40.50983,-104.683105,1456,"CO",36,"Syringa","vulgaris","common lilac","Plantae",159252,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,23,83,2460393,3
+"160781-373-2024","Leaf",110,-11,20788,43.899719,-69.957878,22,"ME",36,"Syringa","vulgaris","common lilac","Plantae",160781,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,8,99,2460409,NA
+"163256-373-2024","Leaf",103,-11,30104,45.08041,-93.364624,265,"MN",36,"Syringa","vulgaris","common lilac","Plantae",163256,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,1,92,2460402,NA
+"163671-373-2024","Leaf",103,0,30437,45.08041,-93.364624,266,"MN",36,"Syringa","vulgaris","common lilac","Plantae",163671,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,12,103,2460413,8
+"163728-373-2024","Leaf",103,-8,30440,45.079914,-93.365784,266,"MN",36,"Syringa","vulgaris","common lilac","Plantae",163728,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,4,95,2460405,3
+"165674-373-2024","Leaf",102,-36,22221,42.275463,-73.59787,265,"NY",36,"Syringa","vulgaris","common lilac","Plantae",165674,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,6,66,2460376,8
+"174091-373-2024","Leaf",54,41,31779,47.166275,-122.537384,74,"WA",36,"Syringa","vulgaris","common lilac","Plantae",174091,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,4,95,2460405,NA
+"176976-373-2024","Leaf",107,-20,32186,43.337627,-70.548935,1,"ME",36,"Syringa","vulgaris","common lilac","Plantae",176976,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,27,87,2460397,8
+"180156-373-2024","Leaf",107,-6,30051,44.478752,-84.672668,364,"MI",36,"Syringa","vulgaris","common lilac","Plantae",180156,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,10,101,2460411,3
+"181567-373-2024","Leaf",105,-1,11313,44.201355,-92.646301,330,"MN",36,"Syringa","vulgaris","common lilac","Plantae",181567,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,13,104,2460414,7
+"182658-373-2024","Leaf",96,-15,33012,42.011364,-93.638145,289,"IA",36,"Syringa","vulgaris","common lilac","Plantae",182658,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,21,81,2460391,NA
+"188430-373-2024","Leaf",54,-5,29890,48.91993,-122.640564,16,"WA",36,"Syringa","vulgaris","common lilac","Plantae",188430,373,"Breaking leaf buds (lilac/honeysuckle)",2024,2,18,49,2460359,13
+"188447-373-2024","Leaf",75,12,33413,40.906773,-81.098923,357,"OH",36,"Syringa","vulgaris","common lilac","Plantae",188447,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,27,87,2460397,NA
+"188951-373-2024","Leaf",105,0,33475,43.457069,-70.795647,112,"ME",36,"Syringa","vulgaris","common lilac","Plantae",188951,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,14,105,2460415,9
+"189755-373-2024","Leaf",70,3,32443,39.90163,-86.175911,242,"IN",36,"Syringa","vulgaris","common lilac","Plantae",189755,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,13,73,2460383,7
+"190002-373-2024","Leaf",104,-32,33563,44.849369,-93.798645,298,"MN",36,"Syringa","vulgaris","common lilac","Plantae",190002,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,12,72,2460382,NA
+"190588-373-2024","Leaf",107,-20,32186,43.337627,-70.548935,1,"ME",36,"Syringa","vulgaris","common lilac","Plantae",190588,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,27,87,2460397,8
+"190665-373-2024","Leaf",93,-8,22580,42.077522,-72.558563,48,"MA",36,"Syringa","vulgaris","common lilac","Plantae",190665,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,25,85,2460395,2
+"191466-373-2024","Leaf",99,-29,33655,43.092091,-78.809837,182,"NY",36,"Syringa","vulgaris","common lilac","Plantae",191466,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,10,70,2460380,NA
+"193523-373-2024","Leaf",107,0,33867,43.33683,-70.55201,6,"ME",36,"Syringa","vulgaris","common lilac","Plantae",193523,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,16,107,2460417,35
+"196861-373-2024","Leaf",100,24,34026,42.259804,-72.662895,69,"MA",36,"Syringa","vulgaris","common lilac","Plantae",196861,373,"Breaking leaf buds (lilac/honeysuckle)",2024,5,3,124,2460434,NA
+"196947-373-2024","Leaf",79,0,30725,42.386509,-71.108315,21,"MA",36,"Syringa","vulgaris","common lilac","Plantae",196947,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,19,79,2460389,7
+"223360-373-2024","Leaf",94,3,36265,40.202461,-105.118294,1542,"CO",36,"Syringa","vulgaris","common lilac","Plantae",223360,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,6,97,2460407,27
+"224716-373-2024","Leaf",65,-8,36540,39.427605,-77.422592,102,"MD",36,"Syringa","vulgaris","common lilac","Plantae",224716,373,"Breaking leaf buds (lilac/honeysuckle)",2024,2,26,57,2460367,NA
+"227854-373-2024","Leaf",75,33,36822,45.896381,-118.312866,587,"OR",36,"Syringa","vulgaris","common lilac","Plantae",227854,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,17,108,2460418,NA
+"227860-373-2024","Leaf",75,33,36822,45.896381,-118.312866,587,"OR",36,"Syringa","vulgaris","common lilac","Plantae",227860,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,17,108,2460418,NA
+"230978-373-2024","Leaf",74,-10,21812,40.481583,-86.974304,210,"IN",36,"Syringa","vulgaris","common lilac","Plantae",230978,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,4,64,2460374,NA
+"232071-373-2024","Leaf",75,25,16267,41.480042,-81.14473,379,"OH",36,"Syringa","vulgaris","common lilac","Plantae",232071,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,9,100,2460410,NA
+"232348-373-2024","Leaf",89,10,37574,34.18959,-110.0131,2015,"AZ",36,"Syringa","vulgaris","common lilac","Plantae",232348,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,8,99,2460409,33
+"233246-373-2024","Leaf",100,1,37781,42.629139,-78.737328,402,"NY",36,"Syringa","vulgaris","common lilac","Plantae",233246,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,10,101,2460411,NA
+"234379-373-2024","Leaf",98,-2,38035,41.897629,-84.046127,241,"MI",36,"Syringa","vulgaris","common lilac","Plantae",234379,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,5,96,2460406,NA
+"237790-373-2024","Leaf",64,3,38489,39.065994,-76.504898,6,"MD",36,"Syringa","vulgaris","common lilac","Plantae",237790,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,7,67,2460377,NA
+"239190-373-2024","Leaf",92,-25,38613,41.590263,-85.873993,245,"IN",36,"Syringa","vulgaris","common lilac","Plantae",239190,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,7,67,2460377,2
+"240069-373-2024","Leaf",111,27,38681,44.691563,-68.591774,97,"ME",36,"Syringa","vulgaris","common lilac","Plantae",240069,373,"Breaking leaf buds (lilac/honeysuckle)",2024,5,17,138,2460448,NA
+"247844-373-2024","Leaf",74,0,26897,40.128613,-75.340515,64,"PA",36,"Syringa","vulgaris","common lilac","Plantae",247844,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,14,74,2460384,1
+"257226-373-2024","Leaf",100,28,42227,43.300621,-76.407166,114,"NY",36,"Syringa","vulgaris","common lilac","Plantae",257226,373,"Breaking leaf buds (lilac/honeysuckle)",2024,5,7,128,2460438,NA
+"257296-373-2024","Leaf",74,-8,42235,39.994583,-86.345215,286,"IN",36,"Syringa","vulgaris","common lilac","Plantae",257296,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,6,66,2460376,NA
+"257475-373-2024","Leaf",94,3,42283,40.60405,-105.120705,1537,"CO",36,"Syringa","vulgaris","common lilac","Plantae",257475,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,6,97,2460407,3
+"257476-373-2024","Leaf",94,3,42283,40.60405,-105.120705,1537,"CO",36,"Syringa","vulgaris","common lilac","Plantae",257476,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,6,97,2460407,3
+"259078-373-2024","Leaf",99,3,42537,42.667778,-73.788704,76,"NY",36,"Syringa","vulgaris","common lilac","Plantae",259078,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,11,102,2460412,NA
+"260799-373-2024","Leaf",106,-5,42799,44.940899,-89.622185,379,"WI",36,"Syringa","vulgaris","common lilac","Plantae",260799,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,10,101,2460411,NA
+"264330-373-2024","Leaf",92,29,43319,41.822678,-74.120956,95,"NY",36,"Syringa","vulgaris","common lilac","Plantae",264330,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,30,121,2460431,NA
+"264904-373-2024","Leaf",101,-19,43365,42.369781,-73.70417,81,"NY",36,"Syringa","vulgaris","common lilac","Plantae",264904,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,22,82,2460392,NA
+"264905-373-2024","Leaf",101,-19,43365,42.369781,-73.70417,81,"NY",36,"Syringa","vulgaris","common lilac","Plantae",264905,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,22,82,2460392,NA
+"265511-373-2024","Leaf",91,-22,43517,41.978619,-87.669334,183,"IL",36,"Syringa","vulgaris","common lilac","Plantae",265511,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,9,69,2460379,NA
+"267711-373-2024","Leaf",103,-51,43766,43.235752,-95.861717,432,"IA",36,"Syringa","vulgaris","common lilac","Plantae",267711,373,"Breaking leaf buds (lilac/honeysuckle)",2024,2,21,52,2460362,NA
+"267847-373-2024","Leaf",103,0,43897,45.052784,-93.381195,277,"MN",36,"Syringa","vulgaris","common lilac","Plantae",267847,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,12,103,2460413,8
+"268359-373-2024","Leaf",100,-2,38823,42.674614,-78.827103,301,"NY",36,"Syringa","vulgaris","common lilac","Plantae",268359,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,7,98,2460408,NA
+"268756-373-2024","Leaf",104,18,1917,41.665974,-111.891243,1367,"UT",36,"Syringa","vulgaris","common lilac","Plantae",268756,373,"Breaking leaf buds (lilac/honeysuckle)",2024,5,1,122,2460432,NA
+"270274-373-2024","Leaf",100,-2,38823,42.674614,-78.827103,301,"NY",36,"Syringa","vulgaris","common lilac","Plantae",270274,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,7,98,2460408,NA
+"270421-373-2024","Leaf",105,-1,44326,42.545921,-71.910629,304,"MA",36,"Syringa","vulgaris","common lilac","Plantae",270421,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,13,104,2460414,NA
+"283689-373-2024","Leaf",101,-30,46357,43.135357,-89.390518,258,"WI",36,"Syringa","vulgaris","common lilac","Plantae",283689,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,11,71,2460381,25
+"284455-373-2024","Leaf",124,-13,22442,46.866772,-68.008415,177,"ME",36,"Syringa","vulgaris","common lilac","Plantae",284455,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,20,111,2460421,NA
+"284456-373-2024","Leaf",124,-13,22442,46.866772,-68.008415,177,"ME",36,"Syringa","vulgaris","common lilac","Plantae",284456,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,20,111,2460421,NA
+"284457-373-2024","Leaf",124,-13,22442,46.866772,-68.008415,177,"ME",36,"Syringa","vulgaris","common lilac","Plantae",284457,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,20,111,2460421,NA
+"287797-373-2024","Leaf",106,5,46943,37.219639,-107.799408,2107,"CO",36,"Syringa","vulgaris","common lilac","Plantae",287797,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,20,111,2460421,NA
+"289266-373-2024","Leaf",102,-24,22221,42.275463,-73.59787,265,"NY",36,"Syringa","vulgaris","common lilac","Plantae",289266,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,18,78,2460388,5
+"291394-373-2024","Leaf",73,-16,47397,40.814754,-96.958694,420,"NE",36,"Syringa","vulgaris","common lilac","Plantae",291394,373,"Breaking leaf buds (lilac/honeysuckle)",2024,2,26,57,2460367,NA
+"292207-373-2024","Leaf",99,-5,47597,42.887108,-97.390839,376,"SD",36,"Syringa","vulgaris","common lilac","Plantae",292207,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,3,94,2460404,NA
+"292372-373-2024","Leaf",102,-32,47651,44.924034,-93.195572,258,"MN",36,"Syringa","vulgaris","common lilac","Plantae",292372,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,10,70,2460380,1
+"292744-373-2024","Leaf",109,5,33069,43.841541,-69.502037,-9,"ME",36,"Syringa","vulgaris","common lilac","Plantae",292744,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,23,114,2460424,NA
+"294739-373-2024","Leaf",74,45,10437,41.317673,-81.841103,268,"OH",36,"Syringa","vulgaris","common lilac","Plantae",294739,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,28,119,2460429,NA
+"306051-373-2024","Leaf",119,-14,50240,46.502892,-91.782661,355,"WI",36,"Syringa","vulgaris","common lilac","Plantae",306051,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,14,105,2460415,NA
+"307726-373-2024","Leaf",105,-2,50571,44.571251,-88.284477,254,"WI",36,"Syringa","vulgaris","common lilac","Plantae",307726,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,12,103,2460413,NA
+"308137-373-2024","Leaf",75,-1,50478,37.590187,-81.108215,963,"WV",36,"Syringa","vulgaris","common lilac","Plantae",308137,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,14,74,2460384,NA
+"308142-373-2024","Leaf",75,-1,50478,37.590187,-81.108215,963,"WV",36,"Syringa","vulgaris","common lilac","Plantae",308142,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,14,74,2460384,NA
+"310168-373-2024","Leaf",102,-17,50991,43.089485,-89.291893,282,"WI",36,"Syringa","vulgaris","common lilac","Plantae",310168,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,25,85,2460395,2
+"314255-373-2024","Leaf",111,1,51696,43.986038,-69.34375,20,"ME",36,"Syringa","vulgaris","common lilac","Plantae",314255,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,21,112,2460422,20
+"314269-373-2024","Leaf",53,32,48578,33.765263,-101.873734,1001,"TX",36,"Syringa","vulgaris","common lilac","Plantae",314269,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,25,85,2460395,NA
+"315360-373-2024","Leaf",92,-4,41699,41.155392,-73.684113,160,"NY",36,"Syringa","vulgaris","common lilac","Plantae",315360,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,28,88,2460398,NA
+"315645-373-2024","Leaf",103,-13,37949,42.962578,-90.137413,380,"WI",36,"Syringa","vulgaris","common lilac","Plantae",315645,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,30,90,2460400,19
+"315970-373-2024","Leaf",105,-2,51933,43.223522,-70.582306,-12,"ME",36,"Syringa","vulgaris","common lilac","Plantae",315970,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,12,103,2460413,5
+"316870-373-2024","Leaf",101,5,44042,42.816708,-87.811478,193,"WI",36,"Syringa","vulgaris","common lilac","Plantae",316870,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,15,106,2460416,NA
+"322738-373-2024","Leaf",51,45,51626,47.760349,-122.191719,61,"WA",36,"Syringa","vulgaris","common lilac","Plantae",322738,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,5,96,2460406,NA
+"327079-373-2024","Leaf",104,-1,53812,42.933308,-71.05407,43,"NH",36,"Syringa","vulgaris","common lilac","Plantae",327079,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,12,103,2460413,82
+"328749-373-2024","Leaf",64,-4,54185,39.101555,-96.608582,359,"KS",36,"Syringa","vulgaris","common lilac","Plantae",328749,373,"Breaking leaf buds (lilac/honeysuckle)",2024,2,29,60,2460370,NA
+"328925-373-2024","Leaf",92,-26,2540,41.255749,-73.456375,181,"CT",36,"Syringa","vulgaris","common lilac","Plantae",328925,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,6,66,2460376,NA
+"328929-373-2024","Leaf",92,-26,54229,41.256271,-73.456985,182,"CT",36,"Syringa","vulgaris","common lilac","Plantae",328929,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,6,66,2460376,NA
+"329055-373-2024","Leaf",64,4,54268,39.042301,-95.707298,283,"KS",36,"Syringa","vulgaris","common lilac","Plantae",329055,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,8,68,2460378,NA
+"329074-373-2024","Leaf",93,-4,51050,42.25758,-85.625572,264,"MI",36,"Syringa","vulgaris","common lilac","Plantae",329074,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,29,89,2460399,NA
+"330550-373-2024","Leaf",59,15,54318,38.038147,-84.525055,292,"KY",36,"Syringa","vulgaris","common lilac","Plantae",330550,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,14,74,2460384,NA
+"330822-373-2024","Leaf",102,-23,54381,44.959702,-93.046898,263,"MN",36,"Syringa","vulgaris","common lilac","Plantae",330822,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,19,79,2460389,NA
+"331264-373-2024","Leaf",103,-7,54461,45.057419,-93.44413,294,"MN",36,"Syringa","vulgaris","common lilac","Plantae",331264,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,5,96,2460406,NA
+"332104-373-2024","Leaf",102,1,54653,44.900112,-93.296936,264,"MN",36,"Syringa","vulgaris","common lilac","Plantae",332104,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,12,103,2460413,NA
+"332251-373-2024","Leaf",113,-5,171,41.033333,-114.471436,1775,"NV",36,"Syringa","vulgaris","common lilac","Plantae",332251,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,17,108,2460418,NA
+"332433-373-2024","Leaf",110,4,54744,43.702202,-70.537102,87,"ME",36,"Syringa","vulgaris","common lilac","Plantae",332433,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,23,114,2460424,NA
+"332434-373-2024","Leaf",110,4,54744,43.702202,-70.537102,87,"ME",36,"Syringa","vulgaris","common lilac","Plantae",332434,373,"Breaking leaf buds (lilac/honeysuckle)",2024,4,23,114,2460424,NA
+"333837-373-2024","Leaf",113,11,171,41.033333,-114.471436,1775,"NV",36,"Syringa","vulgaris","common lilac","Plantae",333837,373,"Breaking leaf buds (lilac/honeysuckle)",2024,5,3,124,2460434,NA
+"333838-373-2024","Leaf",113,11,171,41.033333,-114.471436,1775,"NV",36,"Syringa","vulgaris","common lilac","Plantae",333838,373,"Breaking leaf buds (lilac/honeysuckle)",2024,5,3,124,2460434,NA
+"56-205-2024","Bloom",130,-8,9,43.097801,-87.892998,203,"WI",36,"Syringa","vulgaris","common lilac","Plantae",56,205,"Open flowers (lilac)",2024,5,1,122,2460432,1
+"57-205-2024","Bloom",130,-8,9,43.097801,-87.892998,203,"WI",36,"Syringa","vulgaris","common lilac","Plantae",57,205,"Open flowers (lilac)",2024,5,1,122,2460432,1
+"59-205-2024","Bloom",130,-8,9,43.097801,-87.892998,203,"WI",36,"Syringa","vulgaris","common lilac","Plantae",59,205,"Open flowers (lilac)",2024,5,1,122,2460432,1
+"60-205-2024","Bloom",130,-5,9,43.097801,-87.892998,203,"WI",36,"Syringa","vulgaris","common lilac","Plantae",60,205,"Open flowers (lilac)",2024,5,4,125,2460435,1
+"61-205-2024","Bloom",130,-1,9,43.097801,-87.892998,203,"WI",36,"Syringa","vulgaris","common lilac","Plantae",61,205,"Open flowers (lilac)",2024,5,8,129,2460439,1
+"430-205-2024","Bloom",94,-2,101,37.169998,-98.029999,410,"KS",36,"Syringa","vulgaris","common lilac","Plantae",430,205,"Open flowers (lilac)",2024,4,1,92,2460402,16
+"640-205-2024","Bloom",120,-8,777,39.719887,-104.917572,1638,"CO",36,"Syringa","vulgaris","common lilac","Plantae",640,205,"Open flowers (lilac)",2024,4,21,112,2460422,NA
+"896-205-2024","Bloom",133,-11,119,43.722694,-83.057693,233,"MI",36,"Syringa","vulgaris","common lilac","Plantae",896,205,"Open flowers (lilac)",2024,5,1,122,2460432,2
+"1184-205-2024","Bloom",133,-13,119,43.722694,-83.057693,233,"MI",36,"Syringa","vulgaris","common lilac","Plantae",1184,205,"Open flowers (lilac)",2024,4,29,120,2460430,54
+"1320-205-2024","Bloom",107,0,1074,39.367615,-85.242989,282,"IN",36,"Syringa","vulgaris","common lilac","Plantae",1320,205,"Open flowers (lilac)",2024,4,16,107,2460417,41
+"1387-205-2024","Bloom",138,-6,1109,44.750778,-108.767281,1344,"WY",36,"Syringa","vulgaris","common lilac","Plantae",1387,205,"Open flowers (lilac)",2024,5,11,132,2460442,1
+"2099-205-2024","Bloom",137,8,2,43.08535,-70.69133,15,"ME",36,"Syringa","vulgaris","common lilac","Plantae",2099,205,"Open flowers (lilac)",2024,5,24,145,2460455,4
+"2155-205-2024","Bloom",123,-5,113,42.241814,-83.693382,253,"MI",36,"Syringa","vulgaris","common lilac","Plantae",2155,205,"Open flowers (lilac)",2024,4,27,118,2460428,1
+"2156-205-2024","Bloom",123,-5,113,42.241814,-83.693382,253,"MI",36,"Syringa","vulgaris","common lilac","Plantae",2156,205,"Open flowers (lilac)",2024,4,27,118,2460428,1
+"2319-205-2024","Bloom",124,-4,1419,42.011166,-88.503304,280,"IL",36,"Syringa","vulgaris","common lilac","Plantae",2319,205,"Open flowers (lilac)",2024,4,29,120,2460430,7
+"3694-205-2024","Bloom",138,-4,132,45.704201,-95.018402,399,"MN",36,"Syringa","vulgaris","common lilac","Plantae",3694,205,"Open flowers (lilac)",2024,5,13,134,2460444,1
+"5083-205-2024","Bloom",146,-5,1904,47.143215,-93.431,399,"MN",36,"Syringa","vulgaris","common lilac","Plantae",5083,205,"Open flowers (lilac)",2024,5,20,141,2460451,5
+"6116-205-2024","Bloom",129,-9,263,40.58725,-104.963005,1527,"CO",36,"Syringa","vulgaris","common lilac","Plantae",6116,205,"Open flowers (lilac)",2024,4,29,120,2460430,13
+"8403-205-2024","Bloom",158,6,2803,39.971001,-105.397003,2329,"CO",36,"Syringa","vulgaris","common lilac","Plantae",8403,205,"Open flowers (lilac)",2024,6,12,164,2460474,7
+"12886-205-2024","Bloom",102,1,5705,47.904869,-122.303612,115,"WA",36,"Syringa","vulgaris","common lilac","Plantae",12886,205,"Open flowers (lilac)",2024,4,12,103,2460413,NA
+"17982-205-2024","Bloom",129,6,6362,43.012966,-73.649918,108,"NY",36,"Syringa","vulgaris","common lilac","Plantae",17982,205,"Open flowers (lilac)",2024,5,14,135,2460445,13
+"24823-205-2024","Bloom",124,-38,2540,41.255749,-73.456375,181,"CT",36,"Syringa","vulgaris","common lilac","Plantae",24823,205,"Open flowers (lilac)",2024,3,26,86,2460396,1
+"25364-205-2024","Bloom",125,9,1191,42.25259,-87.955826,210,"IL",36,"Syringa","vulgaris","common lilac","Plantae",25364,205,"Open flowers (lilac)",2024,5,13,134,2460444,20
+"25773-205-2024","Bloom",139,-12,8496,46.328629,-96.061256,393,"MN",36,"Syringa","vulgaris","common lilac","Plantae",25773,205,"Open flowers (lilac)",2024,5,6,127,2460437,11
+"38817-205-2024","Bloom",125,3,10143,39.579479,-105.124023,1740,"CO",36,"Syringa","vulgaris","common lilac","Plantae",38817,205,"Open flowers (lilac)",2024,5,7,128,2460438,2
+"39635-205-2024","Bloom",141,-5,10241,44.394394,-69.311577,140,"ME",36,"Syringa","vulgaris","common lilac","Plantae",39635,205,"Open flowers (lilac)",2024,5,15,136,2460446,8
+"43591-205-2024","Bloom",138,-3,132,45.704201,-95.018402,399,"MN",36,"Syringa","vulgaris","common lilac","Plantae",43591,205,"Open flowers (lilac)",2024,5,14,135,2460445,1
+"50310-205-2024","Bloom",132,-4,11526,45.031456,-93.175041,276,"MN",36,"Syringa","vulgaris","common lilac","Plantae",50310,205,"Open flowers (lilac)",2024,5,7,128,2460438,NA
+"55995-205-2024","Bloom",118,-1,105,39.344501,-101.748596,1126,"KS",36,"Syringa","vulgaris","common lilac","Plantae",55995,205,"Open flowers (lilac)",2024,4,26,117,2460427,NA
+"56056-205-2024","Bloom",93,-2,464,37.918934,-91.437325,313,"MO",36,"Syringa","vulgaris","common lilac","Plantae",56056,205,"Open flowers (lilac)",2024,3,31,91,2460401,5
+"60988-205-2024","Bloom",112,-15,5428,48.033489,-122.598724,14,"WA",36,"Syringa","vulgaris","common lilac","Plantae",60988,205,"Open flowers (lilac)",2024,4,6,97,2460407,4
+"61652-205-2024","Bloom",120,-11,10585,41.433689,-81.693153,219,"OH",36,"Syringa","vulgaris","common lilac","Plantae",61652,205,"Open flowers (lilac)",2024,4,18,109,2460419,7
+"67081-205-2024","Bloom",129,6,6362,43.012966,-73.649918,108,"NY",36,"Syringa","vulgaris","common lilac","Plantae",67081,205,"Open flowers (lilac)",2024,5,14,135,2460445,13
+"69134-205-2024","Bloom",132,-30,17768,45.031456,-93.175041,276,"MN",36,"Syringa","vulgaris","common lilac","Plantae",69134,205,"Open flowers (lilac)",2024,4,11,102,2460412,5
+"69504-205-2024","Bloom",134,-5,9652,44.768246,-94.155746,309,"MN",36,"Syringa","vulgaris","common lilac","Plantae",69504,205,"Open flowers (lilac)",2024,5,8,129,2460439,5
+"69944-205-2024","Bloom",144,2,5674,44.910587,-70.266861,261,"ME",36,"Syringa","vulgaris","common lilac","Plantae",69944,205,"Open flowers (lilac)",2024,5,25,146,2460456,5
+"69946-205-2024","Bloom",144,2,5674,44.910587,-70.266861,261,"ME",36,"Syringa","vulgaris","common lilac","Plantae",69946,205,"Open flowers (lilac)",2024,5,25,146,2460456,5
+"84401-205-2024","Bloom",129,6,6362,43.012966,-73.649918,108,"NY",36,"Syringa","vulgaris","common lilac","Plantae",84401,205,"Open flowers (lilac)",2024,5,14,135,2460445,13
+"86667-205-2024","Bloom",135,-2,10383,43.315392,-73.84024,221,"NY",36,"Syringa","vulgaris","common lilac","Plantae",86667,205,"Open flowers (lilac)",2024,5,12,133,2460443,30
+"87200-205-2024","Bloom",129,-11,20351,41.910194,-73.853447,123,"NY",36,"Syringa","vulgaris","common lilac","Plantae",87200,205,"Open flowers (lilac)",2024,4,27,118,2460428,NA
+"87876-205-2024","Bloom",131,4,6481,42.456135,-72.344215,265,"MA",36,"Syringa","vulgaris","common lilac","Plantae",87876,205,"Open flowers (lilac)",2024,5,14,135,2460445,4
+"87877-205-2024","Bloom",131,4,6481,42.456135,-72.344215,265,"MA",36,"Syringa","vulgaris","common lilac","Plantae",87877,205,"Open flowers (lilac)",2024,5,14,135,2460445,4
+"100727-205-2024","Bloom",124,-2,22580,42.077522,-72.558563,48,"MA",36,"Syringa","vulgaris","common lilac","Plantae",100727,205,"Open flowers (lilac)",2024,5,1,122,2460432,4
+"103656-205-2024","Bloom",138,-2,132,45.704201,-95.018402,399,"MN",36,"Syringa","vulgaris","common lilac","Plantae",103656,205,"Open flowers (lilac)",2024,5,15,136,2460446,1
+"103970-205-2024","Bloom",129,2,20305,40.616798,-105.144737,1574,"CO",36,"Syringa","vulgaris","common lilac","Plantae",103970,205,"Open flowers (lilac)",2024,5,10,131,2460441,2
+"109079-205-2024","Bloom",123,-2,5328,42.204594,-85.609924,267,"MI",36,"Syringa","vulgaris","common lilac","Plantae",109079,205,"Open flowers (lilac)",2024,4,30,121,2460431,2
+"122003-205-2024","Bloom",121,-12,25346,40.739483,-111.850883,1378,"UT",36,"Syringa","vulgaris","common lilac","Plantae",122003,205,"Open flowers (lilac)",2024,4,18,109,2460419,2
+"133817-205-2024","Bloom",109,-42,26533,39.637924,-79.967239,296,"WV",36,"Syringa","vulgaris","common lilac","Plantae",133817,205,"Open flowers (lilac)",2024,3,7,67,2460377,9
+"135471-205-2024","Bloom",109,-42,26533,39.637924,-79.967239,296,"WV",36,"Syringa","vulgaris","common lilac","Plantae",135471,205,"Open flowers (lilac)",2024,3,7,67,2460377,9
+"135472-205-2024","Bloom",109,-42,26533,39.637924,-79.967239,296,"WV",36,"Syringa","vulgaris","common lilac","Plantae",135472,205,"Open flowers (lilac)",2024,3,7,67,2460377,9
+"139336-205-2024","Bloom",137,-1,27026,43.413593,-70.810211,157,"ME",36,"Syringa","vulgaris","common lilac","Plantae",139336,205,"Open flowers (lilac)",2024,5,15,136,2460446,4
+"139338-205-2024","Bloom",137,-1,27026,43.413593,-70.810211,157,"ME",36,"Syringa","vulgaris","common lilac","Plantae",139338,205,"Open flowers (lilac)",2024,5,15,136,2460446,4
+"139896-205-2024","Bloom",141,2,27221,44.738373,-68.727715,40,"ME",36,"Syringa","vulgaris","common lilac","Plantae",139896,205,"Open flowers (lilac)",2024,5,22,143,2460453,NA
+"139897-205-2024","Bloom",141,2,27221,44.738373,-68.727715,40,"ME",36,"Syringa","vulgaris","common lilac","Plantae",139897,205,"Open flowers (lilac)",2024,5,22,143,2460453,NA
+"139899-205-2024","Bloom",141,2,27221,44.738373,-68.727715,40,"ME",36,"Syringa","vulgaris","common lilac","Plantae",139899,205,"Open flowers (lilac)",2024,5,22,143,2460453,NA
+"159252-205-2024","Bloom",131,-5,29887,40.50983,-104.683105,1456,"CO",36,"Syringa","vulgaris","common lilac","Plantae",159252,205,"Open flowers (lilac)",2024,5,5,126,2460436,2
+"163256-205-2024","Bloom",131,-6,30104,45.08041,-93.364624,265,"MN",36,"Syringa","vulgaris","common lilac","Plantae",163256,205,"Open flowers (lilac)",2024,5,4,125,2460435,1
+"163671-205-2024","Bloom",131,-3,30437,45.08041,-93.364624,266,"MN",36,"Syringa","vulgaris","common lilac","Plantae",163671,205,"Open flowers (lilac)",2024,5,7,128,2460438,3
+"163728-205-2024","Bloom",131,-3,30440,45.079914,-93.365784,266,"MN",36,"Syringa","vulgaris","common lilac","Plantae",163728,205,"Open flowers (lilac)",2024,5,7,128,2460438,3
+"165674-205-2024","Bloom",130,-1,22221,42.275463,-73.59787,265,"NY",36,"Syringa","vulgaris","common lilac","Plantae",165674,205,"Open flowers (lilac)",2024,5,8,129,2460439,8
+"176976-205-2024","Bloom",142,-1,32186,43.337627,-70.548935,1,"ME",36,"Syringa","vulgaris","common lilac","Plantae",176976,205,"Open flowers (lilac)",2024,5,20,141,2460451,7
+"180156-205-2024","Bloom",138,0,30051,44.478752,-84.672668,364,"MI",36,"Syringa","vulgaris","common lilac","Plantae",180156,205,"Open flowers (lilac)",2024,5,17,138,2460448,6
+"181567-205-2024","Bloom",134,5,11313,44.201355,-92.646301,330,"MN",36,"Syringa","vulgaris","common lilac","Plantae",181567,205,"Open flowers (lilac)",2024,5,18,139,2460449,14
+"182658-205-2024","Bloom",122,-14,33012,42.011364,-93.638145,289,"IA",36,"Syringa","vulgaris","common lilac","Plantae",182658,205,"Open flowers (lilac)",2024,4,17,108,2460418,7
+"188430-205-2024","Bloom",113,-8,29890,48.91993,-122.640564,16,"WA",36,"Syringa","vulgaris","common lilac","Plantae",188430,205,"Open flowers (lilac)",2024,4,14,105,2460415,49
+"188951-205-2024","Bloom",138,4,33475,43.457069,-70.795647,112,"ME",36,"Syringa","vulgaris","common lilac","Plantae",188951,205,"Open flowers (lilac)",2024,5,21,142,2460452,7
+"189755-205-2024","Bloom",107,0,32443,39.90163,-86.175911,242,"IN",36,"Syringa","vulgaris","common lilac","Plantae",189755,205,"Open flowers (lilac)",2024,4,16,107,2460417,5
+"190588-205-2024","Bloom",142,6,32186,43.337627,-70.548935,1,"ME",36,"Syringa","vulgaris","common lilac","Plantae",190588,205,"Open flowers (lilac)",2024,5,27,148,2460458,7
+"190665-205-2024","Bloom",124,0,22580,42.077522,-72.558563,48,"MA",36,"Syringa","vulgaris","common lilac","Plantae",190665,205,"Open flowers (lilac)",2024,5,3,124,2460434,2
+"191466-205-2024","Bloom",126,-20,33655,43.092091,-78.809837,182,"NY",36,"Syringa","vulgaris","common lilac","Plantae",191466,205,"Open flowers (lilac)",2024,4,15,106,2460416,9
+"193523-205-2024","Bloom",142,7,33867,43.33683,-70.55201,6,"ME",36,"Syringa","vulgaris","common lilac","Plantae",193523,205,"Open flowers (lilac)",2024,5,28,149,2460459,12
+"195125-205-2024","Bloom",124,-1,33939,43.021099,-76.126854,165,"NY",36,"Syringa","vulgaris","common lilac","Plantae",195125,205,"Open flowers (lilac)",2024,5,2,123,2460433,NA
+"196861-205-2024","Bloom",126,-2,34026,42.259804,-72.662895,69,"MA",36,"Syringa","vulgaris","common lilac","Plantae",196861,205,"Open flowers (lilac)",2024,5,3,124,2460434,NA
+"197559-205-2024","Bloom",125,0,34076,42.266083,-72.569908,59,"MA",36,"Syringa","vulgaris","common lilac","Plantae",197559,205,"Open flowers (lilac)",2024,5,4,125,2460435,NA
+"223360-205-2024","Bloom",127,9,36265,40.202461,-105.118294,1542,"CO",36,"Syringa","vulgaris","common lilac","Plantae",223360,205,"Open flowers (lilac)",2024,5,15,136,2460446,30
+"227854-205-2024","Bloom",107,1,36822,45.896381,-118.312866,587,"OR",36,"Syringa","vulgaris","common lilac","Plantae",227854,205,"Open flowers (lilac)",2024,4,17,108,2460418,NA
+"227860-205-2024","Bloom",107,1,36822,45.896381,-118.312866,587,"OR",36,"Syringa","vulgaris","common lilac","Plantae",227860,205,"Open flowers (lilac)",2024,4,17,108,2460418,NA
+"232071-205-2024","Bloom",124,-24,16267,41.480042,-81.14473,379,"OH",36,"Syringa","vulgaris","common lilac","Plantae",232071,205,"Open flowers (lilac)",2024,4,9,100,2460410,NA
+"232348-205-2024","Bloom",129,-4,37574,34.18959,-110.0131,2015,"AZ",36,"Syringa","vulgaris","common lilac","Plantae",232348,205,"Open flowers (lilac)",2024,5,4,125,2460435,26
+"233246-205-2024","Bloom",127,4,37781,42.629139,-78.737328,402,"NY",36,"Syringa","vulgaris","common lilac","Plantae",233246,205,"Open flowers (lilac)",2024,5,10,131,2460441,30
+"234379-205-2024","Bloom",123,-8,38035,41.897629,-84.046127,241,"MI",36,"Syringa","vulgaris","common lilac","Plantae",234379,205,"Open flowers (lilac)",2024,4,24,115,2460425,3
+"237771-205-2024","Bloom",115,-11,38491,43.577198,-116.190102,852,"ID",36,"Syringa","vulgaris","common lilac","Plantae",237771,205,"Open flowers (lilac)",2024,4,13,104,2460414,NA
+"239190-205-2024","Bloom",122,-2,38613,41.590263,-85.873993,245,"IN",36,"Syringa","vulgaris","common lilac","Plantae",239190,205,"Open flowers (lilac)",2024,4,29,120,2460430,5
+"240069-205-2024","Bloom",142,0,38681,44.691563,-68.591774,97,"ME",36,"Syringa","vulgaris","common lilac","Plantae",240069,205,"Open flowers (lilac)",2024,5,21,142,2460452,4
+"247844-205-2024","Bloom",111,-3,26897,40.128613,-75.340515,64,"PA",36,"Syringa","vulgaris","common lilac","Plantae",247844,205,"Open flowers (lilac)",2024,4,17,108,2460418,1
+"260799-205-2024","Bloom",136,-6,42799,44.940899,-89.622185,379,"WI",36,"Syringa","vulgaris","common lilac","Plantae",260799,205,"Open flowers (lilac)",2024,5,9,130,2460440,25
+"264330-205-2024","Bloom",124,-3,43319,41.822678,-74.120956,95,"NY",36,"Syringa","vulgaris","common lilac","Plantae",264330,205,"Open flowers (lilac)",2024,4,30,121,2460431,NA
+"264904-205-2024","Bloom",128,0,43365,42.369781,-73.70417,81,"NY",36,"Syringa","vulgaris","common lilac","Plantae",264904,205,"Open flowers (lilac)",2024,5,7,128,2460438,8
+"264905-205-2024","Bloom",128,0,43365,42.369781,-73.70417,81,"NY",36,"Syringa","vulgaris","common lilac","Plantae",264905,205,"Open flowers (lilac)",2024,5,7,128,2460438,8
+"267563-205-2024","Bloom",124,-6,43837,35.639668,-105.969917,2075,"NM",36,"Syringa","vulgaris","common lilac","Plantae",267563,205,"Open flowers (lilac)",2024,4,27,118,2460428,NA
+"267711-205-2024","Bloom",131,-3,43766,43.235752,-95.861717,432,"IA",36,"Syringa","vulgaris","common lilac","Plantae",267711,205,"Open flowers (lilac)",2024,5,7,128,2460438,27
+"267847-205-2024","Bloom",131,-2,43897,45.052784,-93.381195,277,"MN",36,"Syringa","vulgaris","common lilac","Plantae",267847,205,"Open flowers (lilac)",2024,5,8,129,2460439,4
+"268756-205-2024","Bloom",138,-16,1917,41.665974,-111.891243,1367,"UT",36,"Syringa","vulgaris","common lilac","Plantae",268756,205,"Open flowers (lilac)",2024,5,1,122,2460432,NA
+"270421-205-2024","Bloom",136,7,44326,42.545921,-71.910629,304,"MA",36,"Syringa","vulgaris","common lilac","Plantae",270421,205,"Open flowers (lilac)",2024,5,22,143,2460453,39
+"283689-205-2024","Bloom",126,1,46357,43.135357,-89.390518,258,"WI",36,"Syringa","vulgaris","common lilac","Plantae",283689,205,"Open flowers (lilac)",2024,5,6,127,2460437,9
+"287797-205-2024","Bloom",141,13,46943,37.219639,-107.799408,2107,"CO",36,"Syringa","vulgaris","common lilac","Plantae",287797,205,"Open flowers (lilac)",2024,6,2,154,2460464,16
+"289266-205-2024","Bloom",130,6,22221,42.275463,-73.59787,265,"NY",36,"Syringa","vulgaris","common lilac","Plantae",289266,205,"Open flowers (lilac)",2024,5,15,136,2460446,7
+"292207-205-2024","Bloom",128,-11,47597,42.887108,-97.390839,376,"SD",36,"Syringa","vulgaris","common lilac","Plantae",292207,205,"Open flowers (lilac)",2024,4,26,117,2460427,1
+"292372-205-2024","Bloom",129,-1,47651,44.924034,-93.195572,258,"MN",36,"Syringa","vulgaris","common lilac","Plantae",292372,205,"Open flowers (lilac)",2024,5,7,128,2460438,1
+"292744-205-2024","Bloom",144,10,33069,43.841541,-69.502037,-9,"ME",36,"Syringa","vulgaris","common lilac","Plantae",292744,205,"Open flowers (lilac)",2024,6,2,154,2460464,40
+"294739-205-2024","Bloom",120,-1,10437,41.317673,-81.841103,268,"OH",36,"Syringa","vulgaris","common lilac","Plantae",294739,205,"Open flowers (lilac)",2024,4,28,119,2460429,NA
+"307726-205-2024","Bloom",132,0,50571,44.571251,-88.284477,254,"WI",36,"Syringa","vulgaris","common lilac","Plantae",307726,205,"Open flowers (lilac)",2024,5,11,132,2460442,29
+"310168-205-2024","Bloom",127,-2,50991,43.089485,-89.291893,282,"WI",36,"Syringa","vulgaris","common lilac","Plantae",310168,205,"Open flowers (lilac)",2024,5,4,125,2460435,1
+"314255-205-2024","Bloom",145,5,51696,43.986038,-69.34375,20,"ME",36,"Syringa","vulgaris","common lilac","Plantae",314255,205,"Open flowers (lilac)",2024,5,29,150,2460460,26
+"314269-205-2024","Bloom",82,21,48578,33.765263,-101.873734,1001,"TX",36,"Syringa","vulgaris","common lilac","Plantae",314269,205,"Open flowers (lilac)",2024,4,12,103,2460413,18
+"315645-205-2024","Bloom",129,-10,37949,42.962578,-90.137413,380,"WI",36,"Syringa","vulgaris","common lilac","Plantae",315645,205,"Open flowers (lilac)",2024,4,28,119,2460429,7
+"315970-205-2024","Bloom",139,1,51933,43.223522,-70.582306,-12,"ME",36,"Syringa","vulgaris","common lilac","Plantae",315970,205,"Open flowers (lilac)",2024,5,19,140,2460450,6
+"322738-205-2024","Bloom",106,1,51626,47.760349,-122.191719,61,"WA",36,"Syringa","vulgaris","common lilac","Plantae",322738,205,"Open flowers (lilac)",2024,4,16,107,2460417,11
+"322739-205-2024","Bloom",106,44,51626,47.760349,-122.191719,61,"WA",36,"Syringa","vulgaris","common lilac","Plantae",322739,205,"Open flowers (lilac)",2024,5,29,150,2460460,NA
+"327079-205-2024","Bloom",135,0,53812,42.933308,-71.05407,43,"NH",36,"Syringa","vulgaris","common lilac","Plantae",327079,205,"Open flowers (lilac)",2024,5,14,135,2460445,5
+"328929-205-2024","Bloom",124,-22,54229,41.256271,-73.456985,182,"CT",36,"Syringa","vulgaris","common lilac","Plantae",328929,205,"Open flowers (lilac)",2024,4,11,102,2460412,1
+"329074-205-2024","Bloom",123,-34,51050,42.25758,-85.625572,264,"MI",36,"Syringa","vulgaris","common lilac","Plantae",329074,205,"Open flowers (lilac)",2024,3,29,89,2460399,NA
+"330550-205-2024","Bloom",99,-8,54318,38.038147,-84.525055,292,"KY",36,"Syringa","vulgaris","common lilac","Plantae",330550,205,"Open flowers (lilac)",2024,3,31,91,2460401,11
+"331264-205-2024","Bloom",132,-3,54461,45.057419,-93.44413,294,"MN",36,"Syringa","vulgaris","common lilac","Plantae",331264,205,"Open flowers (lilac)",2024,5,8,129,2460439,6
+"332251-205-2024","Bloom",155,-31,171,41.033333,-114.471436,1775,"NV",36,"Syringa","vulgaris","common lilac","Plantae",332251,205,"Open flowers (lilac)",2024,5,3,124,2460434,16
+"333229-205-2024","Bloom",139,-2,54659,43.6269,-70.310036,16,"ME",36,"Syringa","vulgaris","common lilac","Plantae",333229,205,"Open flowers (lilac)",2024,5,16,137,2460447,9
+"333548-205-2024","Bloom",136,-1,54941,42.004398,-73.203102,367,"CT",36,"Syringa","vulgaris","common lilac","Plantae",333548,205,"Open flowers (lilac)",2024,5,14,135,2460445,NA
+"333837-205-2024","Bloom",155,-31,171,41.033333,-114.471436,1775,"NV",36,"Syringa","vulgaris","common lilac","Plantae",333837,205,"Open flowers (lilac)",2024,5,3,124,2460434,NA
+"333838-205-2024","Bloom",155,-31,171,41.033333,-114.471436,1775,"NV",36,"Syringa","vulgaris","common lilac","Plantae",333838,205,"Open flowers (lilac)",2024,5,3,124,2460434,NA
+"15-373-2024","Leaf",80,-16,9,43.097801,-87.892998,203,"WI",20,"Lonicera","tatarica-arnoldred","Arnold Red honeysuckle","Plantae",15,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,4,64,2460374,1
+"16-373-2024","Leaf",80,-16,9,43.097801,-87.892998,203,"WI",20,"Lonicera","tatarica-arnoldred","Arnold Red honeysuckle","Plantae",16,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,4,64,2460374,1
+"17-373-2024","Leaf",80,-16,9,43.097801,-87.892998,203,"WI",20,"Lonicera","tatarica-arnoldred","Arnold Red honeysuckle","Plantae",17,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,4,64,2460374,1
+"898-373-2024","Leaf",104,-38,119,43.722694,-83.057693,233,"MI",20,"Lonicera","tatarica-arnoldred","Arnold Red honeysuckle","Plantae",898,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,6,66,2460376,NA
+"1183-373-2024","Leaf",104,-38,119,43.722694,-83.057693,233,"MI",20,"Lonicera","tatarica-arnoldred","Arnold Red honeysuckle","Plantae",1183,373,"Breaking leaf buds (lilac/honeysuckle)",2024,3,6,66,2460376,NA
+"5157-373-2024","Leaf",79,-24,2461,42.307705,-71.119911,25,"MA",20,"Lonicera","tatarica-arnoldred","Arnold Red honeysuckle","Plantae",5157,373,"Breaking leaf buds (lilac/honeysuckle)",2024,2,24,55,2460365,NA
+"189991-373-2024","Leaf",79,43,2461,42.307705,-71.119911,25,"MA",20,"Lonicera","tatarica-arnoldred","Arnold Red honeysuckle","Plantae",189991,373,"Breaking leaf buds (lilac/honeysuckle)",2024,5,1,122,2460432,NA
+"15-210-2024","Bloom",127,-5,9,43.097801,-87.892998,203,"WI",20,"Lonicera","tatarica-arnoldred","Arnold Red honeysuckle","Plantae",15,210,"Open flowers (honeysuckle)",2024,5,1,122,2460432,1
+"16-210-2024","Bloom",127,-5,9,43.097801,-87.892998,203,"WI",20,"Lonicera","tatarica-arnoldred","Arnold Red honeysuckle","Plantae",16,210,"Open flowers (honeysuckle)",2024,5,1,122,2460432,1
+"17-210-2024","Bloom",127,-5,9,43.097801,-87.892998,203,"WI",20,"Lonicera","tatarica-arnoldred","Arnold Red honeysuckle","Plantae",17,210,"Open flowers (honeysuckle)",2024,5,1,122,2460432,1
+"898-210-2024","Bloom",130,-8,119,43.722694,-83.057693,233,"MI",20,"Lonicera","tatarica-arnoldred","Arnold Red honeysuckle","Plantae",898,210,"Open flowers (honeysuckle)",2024,5,1,122,2460432,2
+"1183-210-2024","Bloom",130,-8,119,43.722694,-83.057693,233,"MI",20,"Lonicera","tatarica-arnoldred","Arnold Red honeysuckle","Plantae",1183,210,"Open flowers (honeysuckle)",2024,5,1,122,2460432,2
+"5157-210-2024","Bloom",121,-24,2461,42.307705,-71.119911,25,"MA",20,"Lonicera","tatarica-arnoldred","Arnold Red honeysuckle","Plantae",5157,210,"Open flowers (honeysuckle)",2024,4,6,97,2460407,NA
+"13-373-2025","Leaf",109,-5,9,43.097801,-87.892998,203,"WI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",13,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,14,104,2460780,1
+"14-373-2025","Leaf",109,-5,9,43.097801,-87.892998,203,"WI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",14,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,14,104,2460780,1
+"897-373-2025","Leaf",109,-23,119,43.722694,-83.057693,233,"MI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",897,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,27,86,2460762,2
+"1185-373-2025","Leaf",109,-23,119,43.722694,-83.057693,233,"MI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",1185,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,27,86,2460762,2
+"1487-373-2025","Leaf",72,1,464,37.918934,-91.437325,313,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",1487,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,14,73,2460749,NA
+"1488-373-2025","Leaf",72,1,464,37.918934,-91.437325,313,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",1488,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,14,73,2460749,NA
+"2153-373-2025","Leaf",95,-15,113,42.241814,-83.693382,253,"MI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",2153,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,21,80,2460756,2
+"2154-373-2025","Leaf",95,-15,113,42.241814,-83.693382,253,"MI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",2154,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,21,80,2460756,2
+"3475-373-2025","Leaf",111,0,209,43.799999,-72.269997,214,"VT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3475,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,21,111,2460787,7
+"3512-373-2025","Leaf",72,-6,144,37.116482,-93.422562,368,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3512,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,7,66,2460742,1
+"3513-373-2025","Leaf",72,-7,144,37.116482,-93.422562,368,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3513,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,6,65,2460741,8
+"3514-373-2025","Leaf",72,-6,144,37.116482,-93.422562,368,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3514,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,7,66,2460742,1
+"3693-373-2025","Leaf",113,-1,132,45.704201,-95.018402,399,"MN",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3693,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,22,112,2460788,2
+"3695-373-2025","Leaf",113,-1,132,45.704201,-95.018402,399,"MN",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3695,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,22,112,2460788,2
+"3909-373-2025","Leaf",69,7,1900,36.738079,-93.128479,298,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3909,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,17,76,2460752,14
+"4118-373-2025","Leaf",76,23,1624,40.75375,-73.885437,13,"NY",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",4118,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,9,99,2460775,14
+"10248-373-2025","Leaf",69,-11,5220,47.255966,-122.185921,141,"WA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",10248,373,"Breaking leaf buds (lilac/honeysuckle)",2025,2,27,58,2460734,NA
+"10498-373-2025","Leaf",76,7,5287,39.365467,-77.798157,144,"WV",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",10498,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,24,83,2460759,NA
+"10499-373-2025","Leaf",76,7,5287,39.365467,-77.798157,144,"WV",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",10499,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,24,83,2460759,NA
+"12884-373-2025","Leaf",60,1,5705,47.904869,-122.303612,115,"WA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",12884,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,2,61,2460737,NA
+"12885-373-2025","Leaf",60,1,5705,47.904869,-122.303612,115,"WA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",12885,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,2,61,2460737,NA
+"28240-373-2025","Leaf",113,-1,132,45.704201,-95.018402,399,"MN",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",28240,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,22,112,2460788,2
+"28241-373-2025","Leaf",113,-1,132,45.704201,-95.018402,399,"MN",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",28241,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,22,112,2460788,2
+"38579-373-2025","Leaf",77,-7,8253,40.672852,-111.969254,1333,"UT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",38579,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,11,70,2460746,NA
+"39818-373-2025","Leaf",70,7,8904,35.510715,-83.303322,695,"NC",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",39818,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,18,77,2460753,NA
+"40130-373-2025","Leaf",96,-1,10329,42.740646,-73.932823,100,"NY",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",40130,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,5,95,2460771,NA
+"40131-373-2025","Leaf",96,-1,10329,42.740646,-73.932823,100,"NY",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",40131,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,5,95,2460771,NA
+"41730-373-2025","Leaf",80,-1,10585,41.433689,-81.693153,219,"OH",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",41730,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,20,79,2460755,7
+"43592-373-2025","Leaf",113,-1,132,45.704201,-95.018402,399,"MN",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",43592,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,22,112,2460788,2
+"43593-373-2025","Leaf",113,-1,132,45.704201,-95.018402,399,"MN",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",43593,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,22,112,2460788,2
+"67231-373-2025","Leaf",82,-12,17497,35.518261,-105.917198,2056,"NM",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",67231,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,11,70,2460746,NA
+"67332-373-2025","Leaf",72,-1,16682,38.014923,-84.515793,314,"KY",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",67332,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,12,71,2460747,NA
+"85184-373-2025","Leaf",109,-5,20151,43.077843,-87.881523,192,"WI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",85184,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,14,104,2460780,1
+"85185-373-2025","Leaf",109,-5,20151,43.077843,-87.881523,192,"WI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",85185,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,14,104,2460780,1
+"85186-373-2025","Leaf",109,-5,20151,43.077843,-87.881523,192,"WI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",85186,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,14,104,2460780,1
+"97798-373-2025","Leaf",110,-6,22151,41.972759,-73.219887,384,"CT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",97798,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,14,104,2460780,1
+"97800-373-2025","Leaf",110,-6,22151,41.972759,-73.219887,384,"CT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",97800,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,14,104,2460780,1
+"97801-373-2025","Leaf",110,-6,22151,41.972759,-73.219887,384,"CT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",97801,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,14,104,2460780,1
+"103646-373-2025","Leaf",69,7,17591,36.73835,-93.129013,298,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",103646,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,17,76,2460752,14
+"118758-373-2025","Leaf",76,5,25041,38.426029,-78.923943,395,"VA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",118758,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,22,81,2460757,14
+"118759-373-2025","Leaf",76,5,25041,38.426029,-78.923943,395,"VA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",118759,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,22,81,2460757,14
+"120514-373-2025","Leaf",88,-3,22259,41.913818,-87.720345,183,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",120514,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,26,85,2460761,NA
+"120535-373-2025","Leaf",88,5,25182,41.913658,-87.71904,183,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",120535,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,3,93,2460769,NA
+"120542-373-2025","Leaf",88,5,25182,41.913658,-87.71904,183,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",120542,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,3,93,2460769,NA
+"122421-373-2025","Leaf",88,5,25193,41.913685,-87.714592,183,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",122421,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,3,93,2460769,NA
+"122428-373-2025","Leaf",88,5,25193,41.913685,-87.714592,183,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",122428,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,3,93,2460769,NA
+"123192-373-2025","Leaf",88,-5,25183,41.913918,-87.699188,182,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123192,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,24,83,2460759,NA
+"123199-373-2025","Leaf",88,-5,25183,41.913918,-87.699188,182,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123199,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,24,83,2460759,NA
+"123338-373-2025","Leaf",88,-3,25427,41.913925,-87.688812,181,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123338,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,26,85,2460761,1
+"123342-373-2025","Leaf",88,0,25427,41.913925,-87.688812,181,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123342,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,29,88,2460764,2
+"123354-373-2025","Leaf",88,5,25428,41.913986,-87.683258,181,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123354,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,3,93,2460769,15
+"123367-373-2025","Leaf",88,5,25428,41.913986,-87.683258,181,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123367,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,3,93,2460769,8
+"123372-373-2025","Leaf",88,-5,25430,41.914284,-87.679932,181,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123372,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,24,83,2460759,NA
+"123467-373-2025","Leaf",88,-5,25432,41.914173,-87.676033,181,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123467,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,24,83,2460759,NA
+"123477-373-2025","Leaf",88,1,25433,41.91423,-87.671959,180,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123477,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,30,89,2460765,7
+"123493-373-2025","Leaf",88,-11,25434,41.914272,-87.668953,180,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123493,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,18,77,2460753,NA
+"127605-373-2025","Leaf",93,-2,25915,42.49432,-70.891479,23,"MA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",127605,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,1,91,2460767,3
+"144370-373-2025","Leaf",83,0,26119,40.751404,-111.863243,1437,"UT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",144370,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,24,83,2460759,11
+"144373-373-2025","Leaf",86,0,25346,40.739483,-111.850883,1378,"UT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",144373,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,27,86,2460762,17
+"160101-373-2025","Leaf",115,2,30051,44.478752,-84.672668,364,"MI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",160101,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,27,117,2460793,15
+"161388-373-2025","Leaf",89,11,23232,41.157562,-104.883636,1893,"WY",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",161388,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,10,100,2460776,1
+"164218-373-2025","Leaf",115,14,30051,44.478752,-84.672668,364,"MI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",164218,373,"Breaking leaf buds (lilac/honeysuckle)",2025,5,9,129,2460805,27
+"164982-373-2025","Leaf",76,1,25686,38.920872,-77.357056,119,"VA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",164982,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,18,77,2460753,6
+"186023-373-2025","Leaf",83,-11,26119,40.751404,-111.863243,1437,"UT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",186023,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,13,72,2460748,3
+"186304-373-2025","Leaf",76,1,33267,38.920841,-77.357124,112,"VA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",186304,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,18,77,2460753,6
+"188595-373-2025","Leaf",87,-5,33402,41.243683,-96.22142,379,"NE",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",188595,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,23,82,2460758,NA
+"196967-373-2025","Leaf",109,-19,34052,43.309284,-78.85627,74,"NY",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",196967,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,31,90,2460766,11
+"230340-373-2025","Leaf",94,35,16267,41.480042,-81.14473,379,"OH",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",230340,373,"Breaking leaf buds (lilac/honeysuckle)",2025,5,9,129,2460805,NA
+"292087-373-2025","Leaf",80,-1,47299,40.567341,-79.966789,305,"PA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",292087,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,20,79,2460755,NA
+"13-205-2025","Bloom",139,-2,9,43.097801,-87.892998,203,"WI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",13,205,"Open flowers (lilac)",2025,5,17,137,2460813,1
+"14-205-2025","Bloom",139,-2,9,43.097801,-87.892998,203,"WI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",14,205,"Open flowers (lilac)",2025,5,17,137,2460813,1
+"897-205-2025","Bloom",136,-3,119,43.722694,-83.057693,233,"MI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",897,205,"Open flowers (lilac)",2025,5,13,133,2460809,7
+"1185-205-2025","Bloom",136,-3,119,43.722694,-83.057693,233,"MI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",1185,205,"Open flowers (lilac)",2025,5,13,133,2460809,7
+"1487-205-2025","Bloom",101,-7,464,37.918934,-91.437325,313,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",1487,205,"Open flowers (lilac)",2025,4,4,94,2460770,21
+"1488-205-2025","Bloom",101,-7,464,37.918934,-91.437325,313,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",1488,205,"Open flowers (lilac)",2025,4,4,94,2460770,21
+"2153-205-2025","Bloom",127,-5,113,42.241814,-83.693382,253,"MI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",2153,205,"Open flowers (lilac)",2025,5,2,122,2460798,1
+"2154-205-2025","Bloom",127,-6,113,42.241814,-83.693382,253,"MI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",2154,205,"Open flowers (lilac)",2025,5,1,121,2460797,1
+"3475-205-2025","Bloom",135,0,209,43.799999,-72.269997,214,"VT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3475,205,"Open flowers (lilac)",2025,5,15,135,2460811,14
+"3512-205-2025","Bloom",100,-10,144,37.116482,-93.422562,368,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3512,205,"Open flowers (lilac)",2025,3,31,90,2460766,6
+"3513-205-2025","Bloom",100,-10,144,37.116482,-93.422562,368,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3513,205,"Open flowers (lilac)",2025,3,31,90,2460766,6
+"3514-205-2025","Bloom",100,-10,144,37.116482,-93.422562,368,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3514,205,"Open flowers (lilac)",2025,3,31,90,2460766,6
+"3521-205-2025","Bloom",147,-14,177,43.970085,-74.21788,545,"NY",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3521,205,"Open flowers (lilac)",2025,5,13,133,2460809,NA
+"3693-205-2025","Bloom",134,0,132,45.704201,-95.018402,399,"MN",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3693,205,"Open flowers (lilac)",2025,5,14,134,2460810,1
+"3695-205-2025","Bloom",134,0,132,45.704201,-95.018402,399,"MN",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3695,205,"Open flowers (lilac)",2025,5,14,134,2460810,1
+"3909-205-2025","Bloom",92,6,1900,36.738079,-93.128479,298,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",3909,205,"Open flowers (lilac)",2025,4,8,98,2460774,1
+"4118-205-2025","Bloom",112,1,1624,40.75375,-73.885437,13,"NY",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",4118,205,"Open flowers (lilac)",2025,4,23,113,2460789,5
+"10248-205-2025","Bloom",109,-1,5220,47.255966,-122.185921,141,"WA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",10248,205,"Open flowers (lilac)",2025,4,18,108,2460784,47
+"10498-205-2025","Bloom",108,-12,5287,39.365467,-77.798157,144,"WV",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",10498,205,"Open flowers (lilac)",2025,4,6,96,2460772,3
+"10499-205-2025","Bloom",108,-12,5287,39.365467,-77.798157,144,"WV",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",10499,205,"Open flowers (lilac)",2025,4,6,96,2460772,3
+"28240-205-2025","Bloom",134,0,132,45.704201,-95.018402,399,"MN",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",28240,205,"Open flowers (lilac)",2025,5,14,134,2460810,1
+"28241-205-2025","Bloom",134,0,132,45.704201,-95.018402,399,"MN",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",28241,205,"Open flowers (lilac)",2025,5,14,134,2460810,1
+"38271-205-2025","Bloom",80,7,9981,35.113998,-80.787262,186,"NC",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",38271,205,"Open flowers (lilac)",2025,3,28,87,2460763,NA
+"38579-205-2025","Bloom",112,-5,8253,40.672852,-111.969254,1333,"UT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",38579,205,"Open flowers (lilac)",2025,4,17,107,2460783,7
+"39818-205-2025","Bloom",96,46,8904,35.510715,-83.303322,695,"NC",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",39818,205,"Open flowers (lilac)",2025,5,22,142,2460818,33
+"41730-205-2025","Bloom",119,-5,10585,41.433689,-81.693153,219,"OH",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",41730,205,"Open flowers (lilac)",2025,4,24,114,2460790,7
+"43592-205-2025","Bloom",134,0,132,45.704201,-95.018402,399,"MN",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",43592,205,"Open flowers (lilac)",2025,5,14,134,2460810,1
+"43593-205-2025","Bloom",134,0,132,45.704201,-95.018402,399,"MN",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",43593,205,"Open flowers (lilac)",2025,5,14,134,2460810,1
+"85184-205-2025","Bloom",139,-2,20151,43.077843,-87.881523,192,"WI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",85184,205,"Open flowers (lilac)",2025,5,17,137,2460813,1
+"85185-205-2025","Bloom",139,-2,20151,43.077843,-87.881523,192,"WI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",85185,205,"Open flowers (lilac)",2025,5,17,137,2460813,1
+"85186-205-2025","Bloom",139,-2,20151,43.077843,-87.881523,192,"WI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",85186,205,"Open flowers (lilac)",2025,5,17,137,2460813,1
+"97798-205-2025","Bloom",131,0,22151,41.972759,-73.219887,384,"CT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",97798,205,"Open flowers (lilac)",2025,5,11,131,2460807,1
+"97800-205-2025","Bloom",131,0,22151,41.972759,-73.219887,384,"CT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",97800,205,"Open flowers (lilac)",2025,5,11,131,2460807,1
+"97801-205-2025","Bloom",131,0,22151,41.972759,-73.219887,384,"CT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",97801,205,"Open flowers (lilac)",2025,5,11,131,2460807,1
+"103646-205-2025","Bloom",92,6,17591,36.73835,-93.129013,298,"MO",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",103646,205,"Open flowers (lilac)",2025,4,8,98,2460774,1
+"118758-205-2025","Bloom",107,-6,25041,38.426029,-78.923943,395,"VA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",118758,205,"Open flowers (lilac)",2025,4,11,101,2460777,6
+"118759-205-2025","Bloom",107,-6,25041,38.426029,-78.923943,395,"VA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",118759,205,"Open flowers (lilac)",2025,4,11,101,2460777,6
+"120514-205-2025","Bloom",122,-8,22259,41.913818,-87.720345,183,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",120514,205,"Open flowers (lilac)",2025,4,24,114,2460790,7
+"120535-205-2025","Bloom",122,5,25182,41.913658,-87.71904,183,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",120535,205,"Open flowers (lilac)",2025,5,7,127,2460803,5
+"120542-205-2025","Bloom",122,0,25182,41.913658,-87.71904,183,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",120542,205,"Open flowers (lilac)",2025,5,2,122,2460798,4
+"122421-205-2025","Bloom",122,5,25193,41.913685,-87.714592,183,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",122421,205,"Open flowers (lilac)",2025,5,7,127,2460803,5
+"122428-205-2025","Bloom",122,-7,25193,41.913685,-87.714592,183,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",122428,205,"Open flowers (lilac)",2025,4,25,115,2460791,7
+"122732-205-2025","Bloom",122,-5,25196,41.913803,-87.70285,182,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",122732,205,"Open flowers (lilac)",2025,4,27,117,2460793,5
+"122739-205-2025","Bloom",122,0,25196,41.913803,-87.70285,182,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",122739,205,"Open flowers (lilac)",2025,5,2,122,2460798,5
+"123192-205-2025","Bloom",122,-3,25183,41.913918,-87.699188,182,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123192,205,"Open flowers (lilac)",2025,4,29,119,2460795,5
+"123199-205-2025","Bloom",122,-3,25183,41.913918,-87.699188,182,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123199,205,"Open flowers (lilac)",2025,4,29,119,2460795,5
+"123338-205-2025","Bloom",122,-6,25427,41.913925,-87.688812,181,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123338,205,"Open flowers (lilac)",2025,4,26,116,2460792,3
+"123342-205-2025","Bloom",122,-6,25427,41.913925,-87.688812,181,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123342,205,"Open flowers (lilac)",2025,4,26,116,2460792,3
+"123354-205-2025","Bloom",122,-8,25428,41.913986,-87.683258,181,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123354,205,"Open flowers (lilac)",2025,4,24,114,2460790,2
+"123367-205-2025","Bloom",122,-3,25428,41.913986,-87.683258,181,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123367,205,"Open flowers (lilac)",2025,4,29,119,2460795,4
+"123372-205-2025","Bloom",122,-4,25430,41.914284,-87.679932,181,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123372,205,"Open flowers (lilac)",2025,4,28,118,2460794,6
+"123467-205-2025","Bloom",122,-4,25432,41.914173,-87.676033,181,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123467,205,"Open flowers (lilac)",2025,4,28,118,2460794,6
+"123477-205-2025","Bloom",122,3,25433,41.91423,-87.671959,180,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123477,205,"Open flowers (lilac)",2025,5,5,125,2460801,15
+"123493-205-2025","Bloom",122,3,25434,41.914272,-87.668953,180,"IL",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",123493,205,"Open flowers (lilac)",2025,5,5,125,2460801,7
+"144370-205-2025","Bloom",113,-8,26119,40.751404,-111.863243,1437,"UT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",144370,205,"Open flowers (lilac)",2025,4,15,105,2460781,5
+"144373-205-2025","Bloom",117,-15,25346,40.739483,-111.850883,1378,"UT",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",144373,205,"Open flowers (lilac)",2025,4,12,102,2460778,8
+"161388-205-2025","Bloom",140,10,23232,41.157562,-104.883636,1893,"WY",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",161388,205,"Open flowers (lilac)",2025,5,30,150,2460826,8
+"164982-205-2025","Bloom",104,-4,25686,38.920872,-77.357056,119,"VA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",164982,205,"Open flowers (lilac)",2025,4,10,100,2460776,4
+"186304-205-2025","Bloom",104,-8,33267,38.920841,-77.357124,112,"VA",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",186304,205,"Open flowers (lilac)",2025,4,6,96,2460772,6
+"196967-205-2025","Bloom",134,-15,34052,43.309284,-78.85627,74,"NY",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",196967,205,"Open flowers (lilac)",2025,4,29,119,2460795,5
+"230340-205-2025","Bloom",126,3,16267,41.480042,-81.14473,379,"OH",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",230340,205,"Open flowers (lilac)",2025,5,9,129,2460805,NA
+"56-373-2025","Leaf",109,-16,9,43.097801,-87.892998,203,"WI",36,"Syringa","vulgaris","common lilac","Plantae",56,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,3,93,2460769,1
+"57-373-2025","Leaf",109,-22,9,43.097801,-87.892998,203,"WI",36,"Syringa","vulgaris","common lilac","Plantae",57,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,28,87,2460763,1
+"59-373-2025","Leaf",109,-22,9,43.097801,-87.892998,203,"WI",36,"Syringa","vulgaris","common lilac","Plantae",59,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,28,87,2460763,1
+"60-373-2025","Leaf",109,-5,9,43.097801,-87.892998,203,"WI",36,"Syringa","vulgaris","common lilac","Plantae",60,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,14,104,2460780,1
+"61-373-2025","Leaf",109,-14,9,43.097801,-87.892998,203,"WI",36,"Syringa","vulgaris","common lilac","Plantae",61,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,5,95,2460771,1
+"430-373-2025","Leaf",71,0,101,37.169998,-98.029999,410,"KS",36,"Syringa","vulgaris","common lilac","Plantae",430,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,12,71,2460747,15
+"640-373-2025","Leaf",77,6,777,39.719887,-104.917572,1638,"CO",36,"Syringa","vulgaris","common lilac","Plantae",640,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,24,83,2460759,NA
+"896-373-2025","Leaf",109,-25,119,43.722694,-83.057693,233,"MI",36,"Syringa","vulgaris","common lilac","Plantae",896,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,25,84,2460760,NA
+"1184-373-2025","Leaf",109,-25,119,43.722694,-83.057693,233,"MI",36,"Syringa","vulgaris","common lilac","Plantae",1184,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,25,84,2460760,NA
+"1387-373-2025","Leaf",102,-15,1109,44.750778,-108.767281,1344,"WY",36,"Syringa","vulgaris","common lilac","Plantae",1387,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,28,87,2460763,3
+"2099-373-2025","Leaf",107,2,2,43.08535,-70.69133,15,"ME",36,"Syringa","vulgaris","common lilac","Plantae",2099,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,19,109,2460785,3
+"2155-373-2025","Leaf",95,-13,113,42.241814,-83.693382,253,"MI",36,"Syringa","vulgaris","common lilac","Plantae",2155,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,23,82,2460758,2
+"2156-373-2025","Leaf",95,-13,113,42.241814,-83.693382,253,"MI",36,"Syringa","vulgaris","common lilac","Plantae",2156,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,23,82,2460758,2
+"2319-373-2025","Leaf",90,-2,1419,42.011166,-88.503304,280,"IL",36,"Syringa","vulgaris","common lilac","Plantae",2319,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,29,88,2460764,1
+"3337-373-2025","Leaf",107,6,681,41.296783,-105.5746,2199,"WY",36,"Syringa","vulgaris","common lilac","Plantae",3337,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,23,113,2460789,NA
+"3338-373-2025","Leaf",107,6,681,41.296783,-105.5746,2199,"WY",36,"Syringa","vulgaris","common lilac","Plantae",3338,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,23,113,2460789,NA
+"3694-373-2025","Leaf",113,-1,132,45.704201,-95.018402,399,"MN",36,"Syringa","vulgaris","common lilac","Plantae",3694,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,22,112,2460788,2
+"5083-373-2025","Leaf",118,-1,1904,47.143215,-93.431,399,"MN",36,"Syringa","vulgaris","common lilac","Plantae",5083,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,27,117,2460793,6
+"5556-373-2025","Leaf",73,-13,1601,38.377831,-85.921623,244,"IN",36,"Syringa","vulgaris","common lilac","Plantae",5556,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,1,60,2460736,NA
+"6116-373-2025","Leaf",83,3,263,40.58725,-104.963005,1527,"CO",36,"Syringa","vulgaris","common lilac","Plantae",6116,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,27,86,2460762,5
+"8403-373-2025","Leaf",103,12,2803,39.971001,-105.397003,2329,"CO",36,"Syringa","vulgaris","common lilac","Plantae",8403,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,25,115,2460791,8
+"17982-373-2025","Leaf",107,-7,6362,43.012966,-73.649918,108,"NY",36,"Syringa","vulgaris","common lilac","Plantae",17982,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,10,100,2460776,16
+"18782-373-2025","Leaf",72,-4,6439,37.691261,-97.300652,408,"KS",36,"Syringa","vulgaris","common lilac","Plantae",18782,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,9,68,2460744,NA
+"24823-373-2025","Leaf",89,-19,2540,41.255749,-73.456375,181,"CT",36,"Syringa","vulgaris","common lilac","Plantae",24823,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,11,70,2460746,7
+"38817-373-2025","Leaf",77,7,10143,39.579479,-105.124023,1740,"CO",36,"Syringa","vulgaris","common lilac","Plantae",38817,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,25,84,2460760,3
+"43591-373-2025","Leaf",113,1,132,45.704201,-95.018402,399,"MN",36,"Syringa","vulgaris","common lilac","Plantae",43591,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,24,114,2460790,2
+"50310-373-2025","Leaf",108,1,11526,45.031456,-93.175041,276,"MN",36,"Syringa","vulgaris","common lilac","Plantae",50310,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,19,109,2460785,NA
+"56056-373-2025","Leaf",72,1,464,37.918934,-91.437325,313,"MO",36,"Syringa","vulgaris","common lilac","Plantae",56056,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,14,73,2460749,NA
+"60988-373-2025","Leaf",69,-10,5428,48.033489,-122.598724,14,"WA",36,"Syringa","vulgaris","common lilac","Plantae",60988,373,"Breaking leaf buds (lilac/honeysuckle)",2025,2,28,59,2460735,NA
+"61652-373-2025","Leaf",80,-1,10585,41.433689,-81.693153,219,"OH",36,"Syringa","vulgaris","common lilac","Plantae",61652,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,20,79,2460755,7
+"67081-373-2025","Leaf",107,-7,6362,43.012966,-73.649918,108,"NY",36,"Syringa","vulgaris","common lilac","Plantae",67081,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,10,100,2460776,16
+"69134-373-2025","Leaf",108,-21,17768,45.031456,-93.175041,276,"MN",36,"Syringa","vulgaris","common lilac","Plantae",69134,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,28,87,2460763,14
+"69944-373-2025","Leaf",116,-27,5674,44.910587,-70.266861,261,"ME",36,"Syringa","vulgaris","common lilac","Plantae",69944,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,30,89,2460765,NA
+"69946-373-2025","Leaf",116,-27,5674,44.910587,-70.266861,261,"ME",36,"Syringa","vulgaris","common lilac","Plantae",69946,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,30,89,2460765,NA
+"84401-373-2025","Leaf",107,-7,6362,43.012966,-73.649918,108,"NY",36,"Syringa","vulgaris","common lilac","Plantae",84401,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,10,100,2460776,16
+"87200-373-2025","Leaf",95,-9,20351,41.910194,-73.853447,123,"NY",36,"Syringa","vulgaris","common lilac","Plantae",87200,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,27,86,2460762,NA
+"87876-373-2025","Leaf",110,-20,6481,42.456135,-72.344215,265,"MA",36,"Syringa","vulgaris","common lilac","Plantae",87876,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,31,90,2460766,6
+"87877-373-2025","Leaf",110,-26,6481,42.456135,-72.344215,265,"MA",36,"Syringa","vulgaris","common lilac","Plantae",87877,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,25,84,2460760,NA
+"88628-373-2025","Leaf",115,-19,20787,43.899509,-69.957726,22,"ME",36,"Syringa","vulgaris","common lilac","Plantae",88628,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,6,96,2460772,NA
+"100727-373-2025","Leaf",94,-2,22580,42.077522,-72.558563,48,"MA",36,"Syringa","vulgaris","common lilac","Plantae",100727,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,2,92,2460768,4
+"103656-373-2025","Leaf",113,-3,132,45.704201,-95.018402,399,"MN",36,"Syringa","vulgaris","common lilac","Plantae",103656,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,20,110,2460786,7
+"103970-373-2025","Leaf",78,6,20305,40.616798,-105.144737,1574,"CO",36,"Syringa","vulgaris","common lilac","Plantae",103970,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,25,84,2460760,2
+"106182-373-2025","Leaf",89,13,23232,41.157562,-104.883636,1893,"WY",36,"Syringa","vulgaris","common lilac","Plantae",106182,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,12,102,2460778,1
+"106867-373-2025","Leaf",89,12,23232,41.157562,-104.883636,1893,"WY",36,"Syringa","vulgaris","common lilac","Plantae",106867,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,11,101,2460777,1
+"122003-373-2025","Leaf",86,-12,25346,40.739483,-111.850883,1378,"UT",36,"Syringa","vulgaris","common lilac","Plantae",122003,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,15,74,2460750,5
+"136020-373-2025","Leaf",93,-2,25915,42.49432,-70.891479,23,"MA",36,"Syringa","vulgaris","common lilac","Plantae",136020,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,1,91,2460767,3
+"139336-373-2025","Leaf",110,11,27026,43.413593,-70.810211,157,"ME",36,"Syringa","vulgaris","common lilac","Plantae",139336,373,"Breaking leaf buds (lilac/honeysuckle)",2025,5,1,121,2460797,NA
+"139338-373-2025","Leaf",110,11,27026,43.413593,-70.810211,157,"ME",36,"Syringa","vulgaris","common lilac","Plantae",139338,373,"Breaking leaf buds (lilac/honeysuckle)",2025,5,1,121,2460797,NA
+"159252-373-2025","Leaf",84,0,29887,40.50983,-104.683105,1456,"CO",36,"Syringa","vulgaris","common lilac","Plantae",159252,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,25,84,2460760,5
+"160781-373-2025","Leaf",115,-19,20788,43.899719,-69.957878,22,"ME",36,"Syringa","vulgaris","common lilac","Plantae",160781,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,6,96,2460772,NA
+"174091-373-2025","Leaf",68,17,31779,47.166275,-122.537384,74,"WA",36,"Syringa","vulgaris","common lilac","Plantae",174091,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,26,85,2460761,16
+"180156-373-2025","Leaf",115,2,30051,44.478752,-84.672668,364,"MI",36,"Syringa","vulgaris","common lilac","Plantae",180156,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,27,117,2460793,15
+"182658-373-2025","Leaf",88,11,33012,42.011364,-93.638145,289,"IA",36,"Syringa","vulgaris","common lilac","Plantae",182658,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,9,99,2460775,NA
+"188405-373-2025","Leaf",87,-5,33402,41.243683,-96.22142,379,"NE",36,"Syringa","vulgaris","common lilac","Plantae",188405,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,23,82,2460758,NA
+"188430-373-2025","Leaf",78,7,29890,48.91993,-122.640564,16,"WA",36,"Syringa","vulgaris","common lilac","Plantae",188430,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,26,85,2460761,NA
+"188951-373-2025","Leaf",110,-10,33475,43.457069,-70.795647,112,"ME",36,"Syringa","vulgaris","common lilac","Plantae",188951,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,10,100,2460776,8
+"189755-373-2025","Leaf",75,1,32443,39.90163,-86.175911,242,"IN",36,"Syringa","vulgaris","common lilac","Plantae",189755,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,17,76,2460752,5
+"190665-373-2025","Leaf",94,-6,22580,42.077522,-72.558563,48,"MA",36,"Syringa","vulgaris","common lilac","Plantae",190665,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,29,88,2460764,7
+"191466-373-2025","Leaf",109,-32,33655,43.092091,-78.809837,182,"NY",36,"Syringa","vulgaris","common lilac","Plantae",191466,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,18,77,2460753,NA
+"193523-373-2025","Leaf",111,-6,33867,43.33683,-70.55201,6,"ME",36,"Syringa","vulgaris","common lilac","Plantae",193523,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,15,105,2460781,28
+"195125-373-2025","Leaf",95,-3,33939,43.021099,-76.126854,165,"NY",36,"Syringa","vulgaris","common lilac","Plantae",195125,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,2,92,2460768,NA
+"196947-373-2025","Leaf",77,17,30725,42.386509,-71.108315,21,"MA",36,"Syringa","vulgaris","common lilac","Plantae",196947,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,4,94,2460770,10
+"199297-373-2025","Leaf",72,-2,34249,38.059868,-84.457077,310,"KY",36,"Syringa","vulgaris","common lilac","Plantae",199297,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,11,70,2460746,NA
+"223360-373-2025","Leaf",77,24,36265,40.202461,-105.118294,1542,"CO",36,"Syringa","vulgaris","common lilac","Plantae",223360,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,11,101,2460777,90
+"232348-373-2025","Leaf",82,5,37574,34.18959,-110.0131,2015,"AZ",36,"Syringa","vulgaris","common lilac","Plantae",232348,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,28,87,2460763,NA
+"234379-373-2025","Leaf",94,-1,38035,41.897629,-84.046127,241,"MI",36,"Syringa","vulgaris","common lilac","Plantae",234379,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,3,93,2460769,3
+"237771-373-2025","Leaf",83,-3,38491,43.577198,-116.190102,852,"ID",36,"Syringa","vulgaris","common lilac","Plantae",237771,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,21,80,2460756,NA
+"239190-373-2025","Leaf",90,-12,38613,41.590263,-85.873993,245,"IN",36,"Syringa","vulgaris","common lilac","Plantae",239190,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,19,78,2460754,1
+"247844-373-2025","Leaf",80,-5,26897,40.128613,-75.340515,64,"PA",36,"Syringa","vulgaris","common lilac","Plantae",247844,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,16,75,2460751,1
+"257226-373-2025","Leaf",109,-2,42227,43.300621,-76.407166,114,"NY",36,"Syringa","vulgaris","common lilac","Plantae",257226,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,17,107,2460783,NA
+"260799-373-2025","Leaf",114,10,42799,44.940899,-89.622185,379,"WI",36,"Syringa","vulgaris","common lilac","Plantae",260799,373,"Breaking leaf buds (lilac/honeysuckle)",2025,5,4,124,2460800,11
+"264904-373-2025","Leaf",96,-9,43365,42.369781,-73.70417,81,"NY",36,"Syringa","vulgaris","common lilac","Plantae",264904,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,28,87,2460763,10
+"264905-373-2025","Leaf",96,-9,43365,42.369781,-73.70417,81,"NY",36,"Syringa","vulgaris","common lilac","Plantae",264905,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,28,87,2460763,10
+"265511-373-2025","Leaf",88,-5,43517,41.978619,-87.669334,183,"IL",36,"Syringa","vulgaris","common lilac","Plantae",265511,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,24,83,2460759,NA
+"267711-373-2025","Leaf",103,-16,43766,43.235752,-95.861717,432,"IA",36,"Syringa","vulgaris","common lilac","Plantae",267711,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,28,87,2460763,NA
+"268756-373-2025","Leaf",100,-15,1917,41.665974,-111.891243,1367,"UT",36,"Syringa","vulgaris","common lilac","Plantae",268756,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,26,85,2460761,NA
+"283689-373-2025","Leaf",105,-12,46357,43.135357,-89.390518,258,"WI",36,"Syringa","vulgaris","common lilac","Plantae",283689,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,3,93,2460769,NA
+"287797-373-2025","Leaf",87,22,46943,37.219639,-107.799408,2107,"CO",36,"Syringa","vulgaris","common lilac","Plantae",287797,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,19,109,2460785,NA
+"291394-373-2025","Leaf",78,12,47397,40.814754,-96.958694,420,"NE",36,"Syringa","vulgaris","common lilac","Plantae",291394,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,31,90,2460766,NA
+"292207-373-2025","Leaf",88,19,47597,42.887108,-97.390839,376,"SD",36,"Syringa","vulgaris","common lilac","Plantae",292207,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,17,107,2460783,NA
+"292372-373-2025","Leaf",104,-12,47651,44.924034,-93.195572,258,"MN",36,"Syringa","vulgaris","common lilac","Plantae",292372,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,2,92,2460768,1
+"292805-373-2025","Leaf",83,-10,47798,35.671856,-105.947845,2125,"NM",36,"Syringa","vulgaris","common lilac","Plantae",292805,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,14,73,2460749,NA
+"292806-373-2025","Leaf",83,-10,47798,35.671856,-105.947845,2125,"NM",36,"Syringa","vulgaris","common lilac","Plantae",292806,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,14,73,2460749,NA
+"292807-373-2025","Leaf",83,-10,47798,35.671856,-105.947845,2125,"NM",36,"Syringa","vulgaris","common lilac","Plantae",292807,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,14,73,2460749,NA
+"293585-373-2025","Leaf",104,-1,47993,43.818401,-91.175911,331,"WI",36,"Syringa","vulgaris","common lilac","Plantae",293585,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,13,103,2460779,NA
+"308137-373-2025","Leaf",79,-5,50478,37.590187,-81.108215,963,"WV",36,"Syringa","vulgaris","common lilac","Plantae",308137,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,15,74,2460750,NA
+"308142-373-2025","Leaf",79,-5,50478,37.590187,-81.108215,963,"WV",36,"Syringa","vulgaris","common lilac","Plantae",308142,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,15,74,2460750,NA
+"314255-373-2025","Leaf",115,-4,51696,43.986038,-69.34375,20,"ME",36,"Syringa","vulgaris","common lilac","Plantae",314255,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,21,111,2460787,NA
+"314269-373-2025","Leaf",61,20,48578,33.765263,-101.873734,1001,"TX",36,"Syringa","vulgaris","common lilac","Plantae",314269,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,22,81,2460757,NA
+"315645-373-2025","Leaf",105,2,37949,42.962578,-90.137413,380,"WI",36,"Syringa","vulgaris","common lilac","Plantae",315645,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,17,107,2460783,20
+"315970-373-2025","Leaf",110,-1,51933,43.223522,-70.582306,-12,"ME",36,"Syringa","vulgaris","common lilac","Plantae",315970,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,19,109,2460785,6
+"316870-373-2025","Leaf",108,38,44042,42.816708,-87.811478,193,"WI",36,"Syringa","vulgaris","common lilac","Plantae",316870,373,"Breaking leaf buds (lilac/honeysuckle)",2025,5,26,146,2460822,45
+"322738-373-2025","Leaf",68,38,51626,47.760349,-122.191719,61,"WA",36,"Syringa","vulgaris","common lilac","Plantae",322738,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,16,106,2460782,NA
+"326340-373-2025","Leaf",88,-5,53673,41.878113,-87.629799,183,"IL",36,"Syringa","vulgaris","common lilac","Plantae",326340,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,24,83,2460759,NA
+"328925-373-2025","Leaf",89,-19,2540,41.255749,-73.456375,181,"CT",36,"Syringa","vulgaris","common lilac","Plantae",328925,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,11,70,2460746,32
+"328929-373-2025","Leaf",89,-12,54229,41.256271,-73.456985,182,"CT",36,"Syringa","vulgaris","common lilac","Plantae",328929,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,18,77,2460753,6
+"329074-373-2025","Leaf",95,-20,51050,42.25758,-85.625572,264,"MI",36,"Syringa","vulgaris","common lilac","Plantae",329074,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,16,75,2460751,NA
+"331264-373-2025","Leaf",105,-40,54461,45.057419,-93.44413,294,"MN",36,"Syringa","vulgaris","common lilac","Plantae",331264,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,6,65,2460741,NA
+"332251-373-2025","Leaf",106,-23,171,41.033333,-114.471436,1775,"NV",36,"Syringa","vulgaris","common lilac","Plantae",332251,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,24,83,2460759,NA
+"333229-373-2025","Leaf",110,4,54659,43.6269,-70.310036,16,"ME",36,"Syringa","vulgaris","common lilac","Plantae",333229,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,24,114,2460790,26
+"333837-373-2025","Leaf",106,-25,171,41.033333,-114.471436,1775,"NV",36,"Syringa","vulgaris","common lilac","Plantae",333837,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,22,81,2460757,NA
+"333838-373-2025","Leaf",106,-25,171,41.033333,-114.471436,1775,"NV",36,"Syringa","vulgaris","common lilac","Plantae",333838,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,22,81,2460757,NA
+"334235-373-2025","Leaf",115,-3,55069,44.406879,-68.986443,9,"ME",36,"Syringa","vulgaris","common lilac","Plantae",334235,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,22,112,2460788,NA
+"334659-373-2025","Leaf",75,14,55182,39.991276,-86.009056,244,"IN",36,"Syringa","vulgaris","common lilac","Plantae",334659,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,30,89,2460765,NA
+"350123-373-2025","Leaf",90,0,56603,40.789982,-78.01516,413,"PA",36,"Syringa","vulgaris","common lilac","Plantae",350123,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,31,90,2460766,7
+"350392-373-2025","Leaf",73,-8,56653,38.32732,-85.856979,217,"IN",36,"Syringa","vulgaris","common lilac","Plantae",350392,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,6,65,2460741,5
+"350415-373-2025","Leaf",80,-4,56672,41.487301,-81.911697,189,"OH",36,"Syringa","vulgaris","common lilac","Plantae",350415,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,17,76,2460752,7
+"351144-373-2025","Leaf",108,-6,56793,45.087189,-93.128944,285,"MN",36,"Syringa","vulgaris","common lilac","Plantae",351144,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,12,102,2460778,11
+"351411-373-2025","Leaf",76,21,51970,40.398216,-79.995911,321,"PA",36,"Syringa","vulgaris","common lilac","Plantae",351411,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,7,97,2460773,NA
+"351593-373-2025","Leaf",111,-2,56647,43.38118,-87.889183,214,"WI",36,"Syringa","vulgaris","common lilac","Plantae",351593,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,19,109,2460785,2
+"351640-373-2025","Leaf",104,-22,54590,45.028198,-93.312553,260,"MN",36,"Syringa","vulgaris","common lilac","Plantae",351640,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,23,82,2460758,NA
+"351676-373-2025","Leaf",95,-6,56921,42.471622,-76.457161,296,"NY",36,"Syringa","vulgaris","common lilac","Plantae",351676,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,30,89,2460765,7
+"351824-373-2025","Leaf",115,-26,56947,44.67522,-72.923843,200,"VT",36,"Syringa","vulgaris","common lilac","Plantae",351824,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,30,89,2460765,NA
+"362529-373-2025","Leaf",110,-17,57151,43.381897,-73.578537,127,"NY",36,"Syringa","vulgaris","common lilac","Plantae",362529,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,3,93,2460769,NA
+"362568-373-2025","Leaf",75,19,57220,39.700401,-86.022141,257,"IN",36,"Syringa","vulgaris","common lilac","Plantae",362568,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,4,94,2460770,NA
+"362656-373-2025","Leaf",111,-12,57235,43.644108,-70.230568,11,"ME",36,"Syringa","vulgaris","common lilac","Plantae",362656,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,9,99,2460775,NA
+"363010-373-2025","Leaf",95,4,56109,42.21748,-73.860977,20,"NY",36,"Syringa","vulgaris","common lilac","Plantae",363010,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,9,99,2460775,NA
+"364597-373-2025","Leaf",106,-1,57448,42.544052,-72.604378,63,"MA",36,"Syringa","vulgaris","common lilac","Plantae",364597,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,15,105,2460781,NA
+"365342-373-2025","Leaf",115,1,57467,44.809509,-68.789268,41,"ME",36,"Syringa","vulgaris","common lilac","Plantae",365342,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,26,116,2460792,8
+"365346-373-2025","Leaf",102,29,57650,46.916267,-114.058884,1031,"MT",36,"Syringa","vulgaris","common lilac","Plantae",365346,373,"Breaking leaf buds (lilac/honeysuckle)",2025,5,11,131,2460807,NA
+"379329-373-2025","Leaf",77,0,56734,39.364349,-119.241058,1321,"NV",36,"Syringa","vulgaris","common lilac","Plantae",379329,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,18,77,2460753,NA
+"56-205-2025","Bloom",139,-3,9,43.097801,-87.892998,203,"WI",36,"Syringa","vulgaris","common lilac","Plantae",56,205,"Open flowers (lilac)",2025,5,16,136,2460812,1
+"59-205-2025","Bloom",139,-2,9,43.097801,-87.892998,203,"WI",36,"Syringa","vulgaris","common lilac","Plantae",59,205,"Open flowers (lilac)",2025,5,17,137,2460813,1
+"60-205-2025","Bloom",139,-2,9,43.097801,-87.892998,203,"WI",36,"Syringa","vulgaris","common lilac","Plantae",60,205,"Open flowers (lilac)",2025,5,17,137,2460813,1
+"61-205-2025","Bloom",139,-2,9,43.097801,-87.892998,203,"WI",36,"Syringa","vulgaris","common lilac","Plantae",61,205,"Open flowers (lilac)",2025,5,17,137,2460813,1
+"430-205-2025","Bloom",97,-6,101,37.169998,-98.029999,410,"KS",36,"Syringa","vulgaris","common lilac","Plantae",430,205,"Open flowers (lilac)",2025,4,1,91,2460767,20
+"896-205-2025","Bloom",136,-10,119,43.722694,-83.057693,233,"MI",36,"Syringa","vulgaris","common lilac","Plantae",896,205,"Open flowers (lilac)",2025,5,6,126,2460802,3
+"1184-205-2025","Bloom",136,-13,119,43.722694,-83.057693,233,"MI",36,"Syringa","vulgaris","common lilac","Plantae",1184,205,"Open flowers (lilac)",2025,5,3,123,2460799,9
+"1387-205-2025","Bloom",135,-6,1109,44.750778,-108.767281,1344,"WY",36,"Syringa","vulgaris","common lilac","Plantae",1387,205,"Open flowers (lilac)",2025,5,9,129,2460805,2
+"2099-205-2025","Bloom",132,4,2,43.08535,-70.69133,15,"ME",36,"Syringa","vulgaris","common lilac","Plantae",2099,205,"Open flowers (lilac)",2025,5,16,136,2460812,4
+"2155-205-2025","Bloom",127,-8,113,42.241814,-83.693382,253,"MI",36,"Syringa","vulgaris","common lilac","Plantae",2155,205,"Open flowers (lilac)",2025,4,29,119,2460795,1
+"2156-205-2025","Bloom",127,-6,113,42.241814,-83.693382,253,"MI",36,"Syringa","vulgaris","common lilac","Plantae",2156,205,"Open flowers (lilac)",2025,5,1,121,2460797,1
+"2319-205-2025","Bloom",127,-7,1419,42.011166,-88.503304,280,"IL",36,"Syringa","vulgaris","common lilac","Plantae",2319,205,"Open flowers (lilac)",2025,4,30,120,2460796,27
+"3337-205-2025","Bloom",153,-10,681,41.296783,-105.5746,2199,"WY",36,"Syringa","vulgaris","common lilac","Plantae",3337,205,"Open flowers (lilac)",2025,5,23,143,2460819,18
+"3338-205-2025","Bloom",153,-10,681,41.296783,-105.5746,2199,"WY",36,"Syringa","vulgaris","common lilac","Plantae",3338,205,"Open flowers (lilac)",2025,5,23,143,2460819,18
+"3694-205-2025","Bloom",134,-1,132,45.704201,-95.018402,399,"MN",36,"Syringa","vulgaris","common lilac","Plantae",3694,205,"Open flowers (lilac)",2025,5,13,133,2460809,1
+"5083-205-2025","Bloom",143,-6,1904,47.143215,-93.431,399,"MN",36,"Syringa","vulgaris","common lilac","Plantae",5083,205,"Open flowers (lilac)",2025,5,17,137,2460813,6
+"6116-205-2025","Bloom",121,-7,263,40.58725,-104.963005,1527,"CO",36,"Syringa","vulgaris","common lilac","Plantae",6116,205,"Open flowers (lilac)",2025,4,24,114,2460790,15
+"8403-205-2025","Bloom",153,14,2803,39.971001,-105.397003,2329,"CO",36,"Syringa","vulgaris","common lilac","Plantae",8403,205,"Open flowers (lilac)",2025,6,16,167,2460843,23
+"17982-205-2025","Bloom",128,-2,6362,43.012966,-73.649918,108,"NY",36,"Syringa","vulgaris","common lilac","Plantae",17982,205,"Open flowers (lilac)",2025,5,6,126,2460802,6
+"25773-205-2025","Bloom",133,-3,8496,46.328629,-96.061256,393,"MN",36,"Syringa","vulgaris","common lilac","Plantae",25773,205,"Open flowers (lilac)",2025,5,10,130,2460806,NA
+"38817-205-2025","Bloom",118,14,10143,39.579479,-105.124023,1740,"CO",36,"Syringa","vulgaris","common lilac","Plantae",38817,205,"Open flowers (lilac)",2025,5,12,132,2460808,5
+"43591-205-2025","Bloom",134,-1,132,45.704201,-95.018402,399,"MN",36,"Syringa","vulgaris","common lilac","Plantae",43591,205,"Open flowers (lilac)",2025,5,13,133,2460809,1
+"50310-205-2025","Bloom",132,-8,11526,45.031456,-93.175041,276,"MN",36,"Syringa","vulgaris","common lilac","Plantae",50310,205,"Open flowers (lilac)",2025,5,4,124,2460800,15
+"56056-205-2025","Bloom",101,-7,464,37.918934,-91.437325,313,"MO",36,"Syringa","vulgaris","common lilac","Plantae",56056,205,"Open flowers (lilac)",2025,4,4,94,2460770,21
+"60988-205-2025","Bloom",111,-7,5428,48.033489,-122.598724,14,"WA",36,"Syringa","vulgaris","common lilac","Plantae",60988,205,"Open flowers (lilac)",2025,4,14,104,2460780,29
+"61652-205-2025","Bloom",119,-5,10585,41.433689,-81.693153,219,"OH",36,"Syringa","vulgaris","common lilac","Plantae",61652,205,"Open flowers (lilac)",2025,4,24,114,2460790,7
+"67081-205-2025","Bloom",128,-2,6362,43.012966,-73.649918,108,"NY",36,"Syringa","vulgaris","common lilac","Plantae",67081,205,"Open flowers (lilac)",2025,5,6,126,2460802,6
+"69134-205-2025","Bloom",132,-8,17768,45.031456,-93.175041,276,"MN",36,"Syringa","vulgaris","common lilac","Plantae",69134,205,"Open flowers (lilac)",2025,5,4,124,2460800,4
+"69504-205-2025","Bloom",132,-5,9652,44.768246,-94.155746,309,"MN",36,"Syringa","vulgaris","common lilac","Plantae",69504,205,"Open flowers (lilac)",2025,5,7,127,2460803,6
+"69944-205-2025","Bloom",140,-1,5674,44.910587,-70.266861,261,"ME",36,"Syringa","vulgaris","common lilac","Plantae",69944,205,"Open flowers (lilac)",2025,5,19,139,2460815,7
+"69946-205-2025","Bloom",140,-1,5674,44.910587,-70.266861,261,"ME",36,"Syringa","vulgaris","common lilac","Plantae",69946,205,"Open flowers (lilac)",2025,5,19,139,2460815,7
+"84401-205-2025","Bloom",128,-2,6362,43.012966,-73.649918,108,"NY",36,"Syringa","vulgaris","common lilac","Plantae",84401,205,"Open flowers (lilac)",2025,5,6,126,2460802,6
+"87876-205-2025","Bloom",129,-3,6481,42.456135,-72.344215,265,"MA",36,"Syringa","vulgaris","common lilac","Plantae",87876,205,"Open flowers (lilac)",2025,5,6,126,2460802,2
+"87877-205-2025","Bloom",129,-3,6481,42.456135,-72.344215,265,"MA",36,"Syringa","vulgaris","common lilac","Plantae",87877,205,"Open flowers (lilac)",2025,5,6,126,2460802,2
+"88628-205-2025","Bloom",139,0,20787,43.899509,-69.957726,22,"ME",36,"Syringa","vulgaris","common lilac","Plantae",88628,205,"Open flowers (lilac)",2025,5,19,139,2460815,10
+"103656-205-2025","Bloom",134,-1,132,45.704201,-95.018402,399,"MN",36,"Syringa","vulgaris","common lilac","Plantae",103656,205,"Open flowers (lilac)",2025,5,13,133,2460809,1
+"103970-205-2025","Bloom",120,3,20305,40.616798,-105.144737,1574,"CO",36,"Syringa","vulgaris","common lilac","Plantae",103970,205,"Open flowers (lilac)",2025,5,3,123,2460799,1
+"106182-205-2025","Bloom",140,10,23232,41.157562,-104.883636,1893,"WY",36,"Syringa","vulgaris","common lilac","Plantae",106182,205,"Open flowers (lilac)",2025,5,30,150,2460826,8
+"106867-205-2025","Bloom",140,0,23232,41.157562,-104.883636,1893,"WY",36,"Syringa","vulgaris","common lilac","Plantae",106867,205,"Open flowers (lilac)",2025,5,20,140,2460816,1
+"122003-205-2025","Bloom",117,-18,25346,40.739483,-111.850883,1378,"UT",36,"Syringa","vulgaris","common lilac","Plantae",122003,205,"Open flowers (lilac)",2025,4,9,99,2460775,5
+"139336-205-2025","Bloom",133,20,27026,43.413593,-70.810211,157,"ME",36,"Syringa","vulgaris","common lilac","Plantae",139336,205,"Open flowers (lilac)",2025,6,2,153,2460829,32
+"159252-205-2025","Bloom",124,-7,29887,40.50983,-104.683105,1456,"CO",36,"Syringa","vulgaris","common lilac","Plantae",159252,205,"Open flowers (lilac)",2025,4,27,117,2460793,2
+"160781-205-2025","Bloom",139,0,20788,43.899719,-69.957878,22,"ME",36,"Syringa","vulgaris","common lilac","Plantae",160781,205,"Open flowers (lilac)",2025,5,19,139,2460815,10
+"174091-205-2025","Bloom",109,-3,31779,47.166275,-122.537384,74,"WA",36,"Syringa","vulgaris","common lilac","Plantae",174091,205,"Open flowers (lilac)",2025,4,16,106,2460782,21
+"176976-205-2025","Bloom",137,2,32186,43.337627,-70.548935,1,"ME",36,"Syringa","vulgaris","common lilac","Plantae",176976,205,"Open flowers (lilac)",2025,5,19,139,2460815,6
+"180156-205-2025","Bloom",142,-4,30051,44.478752,-84.672668,364,"MI",36,"Syringa","vulgaris","common lilac","Plantae",180156,205,"Open flowers (lilac)",2025,5,18,138,2460814,9
+"182658-205-2025","Bloom",121,-1,33012,42.011364,-93.638145,289,"IA",36,"Syringa","vulgaris","common lilac","Plantae",182658,205,"Open flowers (lilac)",2025,4,30,120,2460796,7
+"188430-205-2025","Bloom",113,6,29890,48.91993,-122.640564,16,"WA",36,"Syringa","vulgaris","common lilac","Plantae",188430,205,"Open flowers (lilac)",2025,4,29,119,2460795,34
+"190588-205-2025","Bloom",137,2,32186,43.337627,-70.548935,1,"ME",36,"Syringa","vulgaris","common lilac","Plantae",190588,205,"Open flowers (lilac)",2025,5,19,139,2460815,6
+"190665-205-2025","Bloom",123,-2,22580,42.077522,-72.558563,48,"MA",36,"Syringa","vulgaris","common lilac","Plantae",190665,205,"Open flowers (lilac)",2025,5,1,121,2460797,1
+"191466-205-2025","Bloom",133,-17,33655,43.092091,-78.809837,182,"NY",36,"Syringa","vulgaris","common lilac","Plantae",191466,205,"Open flowers (lilac)",2025,4,26,116,2460792,4
+"193523-205-2025","Bloom",137,12,33867,43.33683,-70.55201,6,"ME",36,"Syringa","vulgaris","common lilac","Plantae",193523,205,"Open flowers (lilac)",2025,5,29,149,2460825,22
+"196947-205-2025","Bloom",119,8,30725,42.386509,-71.108315,21,"MA",36,"Syringa","vulgaris","common lilac","Plantae",196947,205,"Open flowers (lilac)",2025,5,7,127,2460803,7
+"197559-205-2025","Bloom",124,-1,34076,42.266083,-72.569908,59,"MA",36,"Syringa","vulgaris","common lilac","Plantae",197559,205,"Open flowers (lilac)",2025,5,3,123,2460799,NA
+"199297-205-2025","Bloom",101,-2,34249,38.059868,-84.457077,310,"KY",36,"Syringa","vulgaris","common lilac","Plantae",199297,205,"Open flowers (lilac)",2025,4,9,99,2460775,18
+"223360-205-2025","Bloom",117,1,36265,40.202461,-105.118294,1542,"CO",36,"Syringa","vulgaris","common lilac","Plantae",223360,205,"Open flowers (lilac)",2025,4,28,118,2460794,5
+"232071-205-2025","Bloom",126,3,16267,41.480042,-81.14473,379,"OH",36,"Syringa","vulgaris","common lilac","Plantae",232071,205,"Open flowers (lilac)",2025,5,9,129,2460805,NA
+"232348-205-2025","Bloom",121,51,37574,34.18959,-110.0131,2015,"AZ",36,"Syringa","vulgaris","common lilac","Plantae",232348,205,"Open flowers (lilac)",2025,6,21,172,2460848,57
+"234379-205-2025","Bloom",126,-7,38035,41.897629,-84.046127,241,"MI",36,"Syringa","vulgaris","common lilac","Plantae",234379,205,"Open flowers (lilac)",2025,4,29,119,2460795,3
+"237771-205-2025","Bloom",115,-13,38491,43.577198,-116.190102,852,"ID",36,"Syringa","vulgaris","common lilac","Plantae",237771,205,"Open flowers (lilac)",2025,4,12,102,2460778,NA
+"237790-205-2025","Bloom",105,-12,38489,39.065994,-76.504898,6,"MD",36,"Syringa","vulgaris","common lilac","Plantae",237790,205,"Open flowers (lilac)",2025,4,3,93,2460769,23
+"247844-205-2025","Bloom",114,-7,26897,40.128613,-75.340515,64,"PA",36,"Syringa","vulgaris","common lilac","Plantae",247844,205,"Open flowers (lilac)",2025,4,17,107,2460783,1
+"264905-205-2025","Bloom",126,6,43365,42.369781,-73.70417,81,"NY",36,"Syringa","vulgaris","common lilac","Plantae",264905,205,"Open flowers (lilac)",2025,5,12,132,2460808,11
+"267711-205-2025","Bloom",129,-5,43766,43.235752,-95.861717,432,"IA",36,"Syringa","vulgaris","common lilac","Plantae",267711,205,"Open flowers (lilac)",2025,5,4,124,2460800,27
+"283689-205-2025","Bloom",131,13,46357,43.135357,-89.390518,258,"WI",36,"Syringa","vulgaris","common lilac","Plantae",283689,205,"Open flowers (lilac)",2025,5,24,144,2460820,22
+"287797-205-2025","Bloom",131,6,46943,37.219639,-107.799408,2107,"CO",36,"Syringa","vulgaris","common lilac","Plantae",287797,205,"Open flowers (lilac)",2025,5,17,137,2460813,13
+"292207-205-2025","Bloom",126,-9,47597,42.887108,-97.390839,376,"SD",36,"Syringa","vulgaris","common lilac","Plantae",292207,205,"Open flowers (lilac)",2025,4,27,117,2460793,2
+"292372-205-2025","Bloom",129,-2,47651,44.924034,-93.195572,258,"MN",36,"Syringa","vulgaris","common lilac","Plantae",292372,205,"Open flowers (lilac)",2025,5,7,127,2460803,1
+"292744-205-2025","Bloom",144,19,33069,43.841541,-69.502037,-9,"ME",36,"Syringa","vulgaris","common lilac","Plantae",292744,205,"Open flowers (lilac)",2025,6,12,163,2460839,NA
+"293585-205-2025","Bloom",130,-6,47993,43.818401,-91.175911,331,"WI",36,"Syringa","vulgaris","common lilac","Plantae",293585,205,"Open flowers (lilac)",2025,5,4,124,2460800,1
+"314269-205-2025","Bloom",87,4,48578,33.765263,-101.873734,1001,"TX",36,"Syringa","vulgaris","common lilac","Plantae",314269,205,"Open flowers (lilac)",2025,4,1,91,2460767,NA
+"315645-205-2025","Bloom",132,1,37949,42.962578,-90.137413,380,"WI",36,"Syringa","vulgaris","common lilac","Plantae",315645,205,"Open flowers (lilac)",2025,5,13,133,2460809,9
+"316870-205-2025","Bloom",137,9,44042,42.816708,-87.811478,193,"WI",36,"Syringa","vulgaris","common lilac","Plantae",316870,205,"Open flowers (lilac)",2025,5,26,146,2460822,45
+"322738-205-2025","Bloom",108,-2,51626,47.760349,-122.191719,61,"WA",36,"Syringa","vulgaris","common lilac","Plantae",322738,205,"Open flowers (lilac)",2025,4,16,106,2460782,NA
+"322739-205-2025","Bloom",108,-2,51626,47.760349,-122.191719,61,"WA",36,"Syringa","vulgaris","common lilac","Plantae",322739,205,"Open flowers (lilac)",2025,4,16,106,2460782,NA
+"326340-205-2025","Bloom",122,-7,53673,41.878113,-87.629799,183,"IL",36,"Syringa","vulgaris","common lilac","Plantae",326340,205,"Open flowers (lilac)",2025,4,25,115,2460791,4
+"328929-205-2025","Bloom",120,7,54229,41.256271,-73.456985,182,"CT",36,"Syringa","vulgaris","common lilac","Plantae",328929,205,"Open flowers (lilac)",2025,5,7,127,2460803,7
+"329074-205-2025","Bloom",128,-13,51050,42.25758,-85.625572,264,"MI",36,"Syringa","vulgaris","common lilac","Plantae",329074,205,"Open flowers (lilac)",2025,4,25,115,2460791,21
+"332251-205-2025","Bloom",146,-25,171,41.033333,-114.471436,1775,"NV",36,"Syringa","vulgaris","common lilac","Plantae",332251,205,"Open flowers (lilac)",2025,5,1,121,2460797,18
+"333229-205-2025","Bloom",136,2,54659,43.6269,-70.310036,16,"ME",36,"Syringa","vulgaris","common lilac","Plantae",333229,205,"Open flowers (lilac)",2025,5,18,138,2460814,12
+"334235-205-2025","Bloom",140,-6,55069,44.406879,-68.986443,9,"ME",36,"Syringa","vulgaris","common lilac","Plantae",334235,205,"Open flowers (lilac)",2025,5,14,134,2460810,2
+"348425-205-2025","Bloom",120,-3,56278,38.902668,-107.927849,1913,"CO",36,"Syringa","vulgaris","common lilac","Plantae",348425,205,"Open flowers (lilac)",2025,4,27,117,2460793,NA
+"350123-205-2025","Bloom",122,-4,56603,40.789982,-78.01516,413,"PA",36,"Syringa","vulgaris","common lilac","Plantae",350123,205,"Open flowers (lilac)",2025,4,28,118,2460794,7
+"351144-205-2025","Bloom",131,-4,56793,45.087189,-93.128944,285,"MN",36,"Syringa","vulgaris","common lilac","Plantae",351144,205,"Open flowers (lilac)",2025,5,7,127,2460803,3
+"351411-205-2025","Bloom",113,-4,51970,40.398216,-79.995911,321,"PA",36,"Syringa","vulgaris","common lilac","Plantae",351411,205,"Open flowers (lilac)",2025,4,19,109,2460785,7
+"351593-205-2025","Bloom",146,-9,56647,43.38118,-87.889183,214,"WI",36,"Syringa","vulgaris","common lilac","Plantae",351593,205,"Open flowers (lilac)",2025,5,17,137,2460813,1
+"351781-205-2025","Bloom",137,13,54978,43.70602,-70.240883,18,"ME",36,"Syringa","vulgaris","common lilac","Plantae",351781,205,"Open flowers (lilac)",2025,5,30,150,2460826,NA
+"351824-205-2025","Bloom",137,-9,56947,44.67522,-72.923843,200,"VT",36,"Syringa","vulgaris","common lilac","Plantae",351824,205,"Open flowers (lilac)",2025,5,8,128,2460804,13
+"362529-205-2025","Bloom",133,-2,57151,43.381897,-73.578537,127,"NY",36,"Syringa","vulgaris","common lilac","Plantae",362529,205,"Open flowers (lilac)",2025,5,11,131,2460807,5
+"362568-205-2025","Bloom",113,10,57220,39.700401,-86.022141,257,"IN",36,"Syringa","vulgaris","common lilac","Plantae",362568,205,"Open flowers (lilac)",2025,5,3,123,2460799,8
+"362656-205-2025","Bloom",137,3,57235,43.644108,-70.230568,11,"ME",36,"Syringa","vulgaris","common lilac","Plantae",362656,205,"Open flowers (lilac)",2025,5,20,140,2460816,7
+"362834-205-2025","Bloom",135,4,57245,44.177151,-88.460976,231,"WI",36,"Syringa","vulgaris","common lilac","Plantae",362834,205,"Open flowers (lilac)",2025,5,19,139,2460815,42
+"363010-205-2025","Bloom",123,-18,56109,42.21748,-73.860977,20,"NY",36,"Syringa","vulgaris","common lilac","Plantae",363010,205,"Open flowers (lilac)",2025,4,15,105,2460781,6
+"363408-205-2025","Bloom",125,-22,55233,40.013805,-105.276848,1789,"CO",36,"Syringa","vulgaris","common lilac","Plantae",363408,205,"Open flowers (lilac)",2025,4,13,103,2460779,NA
+"365342-205-2025","Bloom",138,8,57467,44.809509,-68.789268,41,"ME",36,"Syringa","vulgaris","common lilac","Plantae",365342,205,"Open flowers (lilac)",2025,5,26,146,2460822,10
+"15-373-2025","Leaf",108,-22,9,43.097801,-87.892998,203,"WI",20,"Lonicera","tatarica-arnoldred","Arnold Red honeysuckle","Plantae",15,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,27,86,2460762,1
+"16-373-2025","Leaf",108,-22,9,43.097801,-87.892998,203,"WI",20,"Lonicera","tatarica-arnoldred","Arnold Red honeysuckle","Plantae",16,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,27,86,2460762,1
+"17-373-2025","Leaf",108,-22,9,43.097801,-87.892998,203,"WI",20,"Lonicera","tatarica-arnoldred","Arnold Red honeysuckle","Plantae",17,373,"Breaking leaf buds (lilac/honeysuckle)",2025,3,27,86,2460762,1
+"898-373-2025","Leaf",109,-5,119,43.722694,-83.057693,233,"MI",20,"Lonicera","tatarica-arnoldred","Arnold Red honeysuckle","Plantae",898,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,14,104,2460780,18
+"1183-373-2025","Leaf",109,-5,119,43.722694,-83.057693,233,"MI",20,"Lonicera","tatarica-arnoldred","Arnold Red honeysuckle","Plantae",1183,373,"Breaking leaf buds (lilac/honeysuckle)",2025,4,14,104,2460780,18
+"15-210-2025","Bloom",136,0,9,43.097801,-87.892998,203,"WI",20,"Lonicera","tatarica-arnoldred","Arnold Red honeysuckle","Plantae",15,210,"Open flowers (honeysuckle)",2025,5,16,136,2460812,1
+"16-210-2025","Bloom",136,0,9,43.097801,-87.892998,203,"WI",20,"Lonicera","tatarica-arnoldred","Arnold Red honeysuckle","Plantae",16,210,"Open flowers (honeysuckle)",2025,5,16,136,2460812,1
+"17-210-2025","Bloom",136,0,9,43.097801,-87.892998,203,"WI",20,"Lonicera","tatarica-arnoldred","Arnold Red honeysuckle","Plantae",17,210,"Open flowers (honeysuckle)",2025,5,16,136,2460812,1
+"898-210-2025","Bloom",135,-2,119,43.722694,-83.057693,233,"MI",20,"Lonicera","tatarica-arnoldred","Arnold Red honeysuckle","Plantae",898,210,"Open flowers (honeysuckle)",2025,5,13,133,2460809,7
+"1183-210-2025","Bloom",135,-2,119,43.722694,-83.057693,233,"MI",20,"Lonicera","tatarica-arnoldred","Arnold Red honeysuckle","Plantae",1183,210,"Open flowers (honeysuckle)",2025,5,13,133,2460809,7
 "13-373-2026","Leaf",91,-2,9,43.097801,-87.892998,203,"WI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",13,373,"Breaking leaf buds (lilac/honeysuckle)",2026,3,30,89,2461130,1
 "14-373-2026","Leaf",91,-2,9,43.097801,-87.892998,203,"WI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",14,373,"Breaking leaf buds (lilac/honeysuckle)",2026,3,30,89,2461130,1
 "897-373-2026","Leaf",105,-2,119,43.722694,-83.057693,233,"MI",35,"Syringa","chinensis","Red Rothomagensis lilac","Plantae",897,373,"Breaking leaf buds (lilac/honeysuckle)",2026,4,13,103,2461144,NA

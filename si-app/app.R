@@ -1,7 +1,6 @@
 # =============================================================================
 # SI-x PRISM predictions vs. first observed leaf / bloom dates
 # Shiny + leaflet replacement for the Tableau Public dashboard
-#   "si-x_prism-ncep_vs_observations_12-19-24 / Dashboard1"
 # =============================================================================
 
 library(shiny)
@@ -10,7 +9,7 @@ library(plotly)
 
 # ---- Settings ----------------------------------------------------------------
 
-DATA_FILE       <- "PRISM-Predictions-Allyears-20261124.csv"
+DATA_FILE       <- "PRISM-Predictions-Allyears-20261211.csv"
 
 # Defaults on first load 
 # Year defaults to the most recent year in the data.
@@ -31,17 +30,14 @@ TAB_GREY  <- "#666666"
 
 # ---- Data -------------------------------------------------------------------
 
-raw <- read.csv(DATA_FILE, stringsAsFactors = FALSE, check.names = FALSE)
-
-# One row per individual x phenophase x year (the file has one duplicate row)
-dat <- raw[!duplicated(raw$indivID_ppID_year), ]
+dat <- read.csv(DATA_FILE, stringsAsFactors = FALSE, check.names = FALSE)
 
 dat$year      <- as.integer(dat$first_yes_year)
 dat$obs_doy   <- as.integer(dat$first_yes_doy)
-dat$pred_doy  <- as.integer(round(dat$predicted))
-# preddiff = first observed day of year - PRISM-predicted day of year
+dat$pred_doy  <- as.integer(round(dat$Pred))
+# ObsMinusPred = first observed day of year - PRISM-predicted day of year
 # (positive = first observed LATER than predicted; negative = EARLIER)
-dat$diff      <- as.numeric(dat$preddiff)
+dat$diff      <- as.numeric(dat$ObsMinusPred)
 dat$abs_diff  <- abs(dat$diff)
 
 dat$obs_date  <- as.Date(sprintf("%d-%02d-%02d", dat$first_yes_year,
@@ -271,16 +267,25 @@ ui <- fluidPage(
 
     div(class = "about",
       HTML(paste0(
-        "<b>What is shown.</b> Each point is one plant's <i>first observation</i> of leaves or ",
+        "<b>What is shown.</b> Each record is one plant's <i>first observation</i> of leaves or ",
         "flowers in a year &mdash; the first &ldquo;yes&rdquo; reported to Nature's Notebook ",
         "(USA National Phenology Network) &mdash; compared with the date predicted by the ",
         "Extended Spring Indices (SI-x) model run with PRISM daily temperatures. ",
+        "<b>Observed &minus; Predicted</b> is positive when leaves or flowers were first observed ",
+        "<i>later</i> than predicted and negative when first observed <i>earlier</i>. ",
         "A first observation is not necessarily the true date leaves or flowers appeared: ",
         "they may have appeared any time after the observer's previous &ldquo;no&rdquo;. ",
         "The &ldquo;days between prior No and first Yes&rdquo; filter limits how wide that window can be. ",
-        "<b>Observed &minus; Predicted</b> is positive when leaves or flowers were first observed ",
-        "<i>later</i> than predicted and negative when first observed <i>earlier</i>. ",
-        "Map colors are capped at &plusmn;", COLOR_LIMIT, " days."))
+        "All three displays use the records that match the current filters.<br/>",
+        "<b>Map:</b> one circle per record, placed at its site. Color shows Observed &minus; ",
+        "Predicted (capped at &plusmn;", COLOR_LIMIT, " days) and size shows how far apart the ",
+        "two dates are, regardless of direction. ",
+        "<b>Histogram (lower left):</b> how many records fall in each 2-day bin of Observed &minus; ",
+        "Predicted; the dotted line marks 0 (observed on the predicted date). ",
+        "<b>Scatterplot (lower right):</b> one point per record, with the predicted day of year ",
+        "on the horizontal axis and the first observed day of year on the vertical axis, colored as on ",
+        "the map. Points on the dashed 1:1 line were observed on the predicted date; points above it ",
+        "were observed later than predicted and points below it earlier."))
     )
   )
 )
