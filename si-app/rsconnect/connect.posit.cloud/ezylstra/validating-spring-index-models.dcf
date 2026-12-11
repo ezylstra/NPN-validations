@@ -1,0 +1,13 @@
+name: validating-spring-index-models
+title: validating-spring-index-models
+username: ezylstra
+account: ezylstra
+server: connect.posit.cloud
+hostUrl: https://api.connect.posit.cloud/v1
+appId: 01a266e4-40d1-7254-3365-c8ccb7487890
+appGuid:
+bundleId:
+url: https://connect.posit.cloud/ezylstra/content/01a266e4-40d1-7254-3365-c8ccb7487890
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
